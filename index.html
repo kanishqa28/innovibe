@@ -1,0 +1,1985 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Innovibe Pixels LLP – Creative Tech & Marketing Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Outfit:wght@300;400;500;600&family=Changa+One:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Custom cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobileNav">
+      <button class="close-nav" onclick="closeMobileNav()">✕</button>
+      <a href="#hero" onclick="closeMobileNav()">Home</a>
+      <a href="#services" onclick="closeMobileNav()">Services</a>
+      <a href="#about" onclick="closeMobileNav()">About</a>
+      <a href="#clients" onclick="closeMobileNav()">Clients</a>
+      <a href="#process" onclick="closeMobileNav()">Process</a>
+      <a href="#contact" onclick="closeMobileNav()">Contact</a>
+    </div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+      <a href="#hero" class="nav-logo">
+        <img src="innovibe logo.png" alt="Innovibe Pixels" class="logo-image" />
+        <span class="nav-wordmark"><span>I</span>nnovibe Pixels LLM</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#clients">Clients</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button
+        class="theme-toggle"
+        onclick="toggleTheme()"
+        title="Toggle day/night mode"
+      >
+        <span id="themeIcon">🌙</span>
+      </button>
+      <a href="#contact" class="nav-cta">Get in Touch</a>
+      <div
+        class="hamburger"
+        onclick="document.getElementById('mobileNav').classList.add('open')"
+      >
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-grid"></div>
+      <div class="stars" id="stars"></div>
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+
+      <!-- Circuit SVG -->
+      <svg
+        class="circuit-svg"
+        viewBox="0 0 600 800"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <g stroke="#3b82f6" stroke-width="1" fill="none">
+          <path d="M100 0 L100 100 L200 100 L200 200 L400 200" />
+          <path d="M300 0 L300 150 L450 150 L450 300 L600 300" />
+          <path d="M500 100 L500 250 L350 250 L350 400 L600 400" />
+          <path d="M150 300 L150 500 L300 500 L300 700" />
+          <path d="M450 400 L450 600 L550 600" />
+          <circle cx="100" cy="100" r="5" fill="#3b82f6" />
+          <circle cx="200" cy="200" r="5" fill="#3b82f6" />
+          <circle cx="300" cy="150" r="5" fill="#8b5cf6" />
+          <circle cx="450" cy="300" r="5" fill="#8b5cf6" />
+          <circle cx="150" cy="500" r="5" fill="#06b6d4" />
+          <circle cx="300" cy="500" r="5" fill="#06b6d4" />
+          <circle cx="450" cy="600" r="5" fill="#3b82f6" />
+          <rect x="80" y="220" width="40" height="24" rx="4" />
+          <rect x="280" y="330" width="40" height="24" rx="4" />
+          <rect x="420" y="450" width="40" height="24" rx="4" />
+        </g>
+      </svg>
+
+      <div class="hero-content">
+        <div class="hero-badge">Est. 2025 · Tech & Marketing Studio</div>
+        <h1 class="hero-h1 changa-one-regular">
+          Where Pixels Meet<br />
+          <span class="line2">Innovation & Growth</span>
+        </h1>
+        <p class="hero-sub">
+          Innovibe Pixels LLP is a full-service creative tech and marketing
+          studio — crafting digital experiences that captivate, convert, and
+          elevate brands to the next level.
+        </p>
+        <!-- HERO TOGGLE -->
+        <div class="hero-toggle-wrap">
+          <div class="toggle-pills">
+            <button
+              class="toggle-pill it active"
+              onclick="switchHeroPanel('it', this)"
+            >
+              <span class="pill-icon">💻</span> IT Solutions
+            </button>
+            <button
+              class="toggle-pill mkt"
+              onclick="switchHeroPanel('mkt', this)"
+            >
+              <span class="pill-icon">📣</span> Digital Marketing
+            </button>
+          </div>
+
+          <div class="hero-panels">
+            <!-- IT SOLUTIONS PANEL -->
+            <div class="hero-panel it-panel active" id="panel-it">
+              <div class="mini-services">
+                <div class="mini-card">
+                  <div class="mini-icon">🌐</div>
+                  <div>
+                    <div class="mini-title">Web Development</div>
+                    <div class="mini-desc">
+                      Custom websites & web apps built with React, Next.js &
+                      Node
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">📱</div>
+                  <div>
+                    <div class="mini-title">Mobile Apps</div>
+                    <div class="mini-desc">
+                      iOS & Android apps with Flutter & React Native
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">🎨</div>
+                  <div>
+                    <div class="mini-title">UI/UX Design</div>
+                    <div class="mini-desc">
+                      Figma-based research-led interface design
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">☁️</div>
+                  <div>
+                    <div class="mini-title">Cloud & DevOps</div>
+                    <div class="mini-desc">
+                      AWS, GCP infrastructure & CI/CD pipelines
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">🔒</div>
+                  <div>
+                    <div class="mini-title">Cybersecurity</div>
+                    <div class="mini-desc">
+                      Security audits, pen testing & hardening
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">🤖</div>
+                  <div>
+                    <div class="mini-title">AI Integration</div>
+                    <div class="mini-desc">
+                      LLM, automation & AI-powered product features
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="panel-cta-row">
+                <a
+                  href="#services"
+                  class="btn-it"
+                  onclick="switchSvcTab(event, 'it')"
+                >
+                  Explore IT Services →
+                </a>
+                <a href="#contact" class="btn-ghost-sm">Book a Tech Call</a>
+              </div>
+            </div>
+
+            <!-- DIGITAL MARKETING PANEL -->
+            <div class="hero-panel mkt-panel" id="panel-mkt">
+              <div class="mini-services">
+                <div class="mini-card">
+                  <div class="mini-icon">🎨</div>
+                  <div>
+                    <div class="mini-title">Creative, Design & Production</div>
+                    <div class="mini-desc">
+                      Concept development, broadcast production, print &
+                      collateral design
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">📣</div>
+                  <div>
+                    <div class="mini-title">Public Relations & Promotion</div>
+                    <div class="mini-desc">
+                      Trade & consumer media, event planning, social media /
+                      social networking
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">🌐</div>
+                  <div>
+                    <div class="mini-title">
+                      Internet Marketing & Multimedia
+                    </div>
+                    <div class="mini-desc">
+                      Web design, CMS, SEO/SEM strategy, mobile marketing &
+                      e-commerce
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">📺</div>
+                  <div>
+                    <div class="mini-title">Media Planning</div>
+                    <div class="mini-desc">
+                      Radio, TV, print, outdoor, digital & online, interactive
+                      marketing
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">📋</div>
+                  <div>
+                    <div class="mini-title">Account Management</div>
+                    <div class="mini-desc">
+                      Strategic planning, brand positioning, marketing plan
+                      development & research
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">🖨️</div>
+                  <div>
+                    <div class="mini-title">Print Production</div>
+                    <div class="mini-desc">
+                      Brochures, newsletters, publications, direct mail & annual
+                      reports
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="panel-cta-row">
+                <a
+                  href="#services"
+                  class="btn-mkt"
+                  onclick="switchSvcTab(event, 'mkt')"
+                >
+                  Explore All 12 Services →
+                </a>
+                <a href="#contact" class="btn-ghost-sm">Get a Free Audit</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats floating right -->
+      <div class="hero-right">
+        <div class="stat-card">
+          <div class="stat-num">
+            <span class="count-num" data-target="60">0</span><span>+</span>
+          </div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">
+            <span class="count-num" data-target="20">0</span><span>+</span>
+          </div>
+          <div class="stat-label">Govt Clients</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">
+            <span class="count-num" data-target="98">0</span><span>%</span>
+          </div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+      </div>
+
+      <div class="scroll-hint">
+        <span>SCROLL</span>
+        <div class="mouse"><div class="wheel"></div></div>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="services-header reveal">
+        <div class="section-tag">What We Do</div>
+        <h2 class="section-h2">Our <em>Expert</em> Services</h2>
+        <p class="section-sub">
+          Two powerhouse divisions. One seamless studio. Choose your path below.
+        </p>
+      </div>
+
+      <!-- Tab switcher -->
+      <div class="services-toggle-bar reveal reveal-delay-1">
+        <button
+          class="svc-tab it-tab active"
+          id="svcTabIt"
+          onclick="switchSvcTabBtn('it')"
+        >
+          💻 &nbsp; IT Solutions
+        </button>
+        <button
+          class="svc-tab mkt-tab"
+          id="svcTabMkt"
+          onclick="switchSvcTabBtn('mkt')"
+        >
+          📣 &nbsp; Digital Marketing
+        </button>
+      </div>
+
+      <!-- IT SOLUTIONS panel -->
+      <div class="svc-panel active" id="svcPanelIt">
+        <div class="services-grid it-grid">
+          <div
+            class="service-card reveal reveal-delay-1"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(59, 130, 246, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-blue">🌐</div>
+            <div class="service-title">Web Development</div>
+            <div class="service-desc">
+              Full-stack websites and web applications engineered for
+              performance, scalability, and stunning user experience using the
+              latest frameworks.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">React</span
+              ><span class="service-tag">Next.js</span
+              ><span class="service-tag">Node.js</span
+              ><span class="service-tag">MongoDB</span>
+            </div>
+          </div>
+          <div
+            class="service-card reveal reveal-delay-2"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(6, 182, 212, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-cyan">📱</div>
+            <div class="service-title">Mobile App Development</div>
+            <div class="service-desc">
+              Cross-platform iOS and Android applications with native
+              performance, fluid animations, and seamless backend integration.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Flutter</span
+              ><span class="service-tag">React Native</span
+              ><span class="service-tag">iOS</span
+              ><span class="service-tag">Android</span>
+            </div>
+          </div>
+          <div
+            class="service-card reveal reveal-delay-3"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(139, 92, 246, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-purple">🎨</div>
+            <div class="service-title">UI/UX Design</div>
+            <div class="service-desc">
+              Research-backed, pixel-perfect interface design that solves real
+              user problems while looking absolutely outstanding.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Figma</span
+              ><span class="service-tag">Prototyping</span
+              ><span class="service-tag">UX Research</span>
+            </div>
+          </div>
+          <div
+            class="service-card reveal reveal-delay-1"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(34, 197, 94, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-green">☁️</div>
+            <div class="service-title">Cloud & DevOps</div>
+            <div class="service-desc">
+              Robust cloud infrastructure on AWS & GCP with automated CI/CD
+              pipelines, containerisation, and 99.9% uptime SLAs.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">AWS</span
+              ><span class="service-tag">GCP</span
+              ><span class="service-tag">Docker</span
+              ><span class="service-tag">CI/CD</span>
+            </div>
+          </div>
+          <div
+            class="service-card reveal reveal-delay-2"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(249, 115, 22, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-orange">🔒</div>
+            <div class="service-title">Cybersecurity</div>
+            <div class="service-desc">
+              Comprehensive security audits, penetration testing, vulnerability
+              assessments, and proactive hardening to protect your digital
+              assets.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Pen Testing</span
+              ><span class="service-tag">VAPT</span
+              ><span class="service-tag">Compliance</span>
+            </div>
+          </div>
+          <div
+            class="service-card reveal reveal-delay-3"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(59, 130, 246, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-blue">🤖</div>
+            <div class="service-title">AI & Automation</div>
+            <div class="service-desc">
+              Integrate cutting-edge AI, LLMs, and workflow automation into your
+              products to boost efficiency and unlock intelligent features.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">LLM</span
+              ><span class="service-tag">OpenAI</span
+              ><span class="service-tag">Automation</span
+              ><span class="service-tag">ML</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DIGITAL MARKETING panel -->
+      <div class="svc-panel" id="svcPanelMkt">
+        <div
+          class="services-grid mkt-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr))"
+        >
+          <!-- 1 Creative Design -->
+          <div
+            class="service-card reveal reveal-delay-1"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(236, 72, 153, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-pink">🎨</div>
+            <div class="service-title">Creative, Design & Production</div>
+            <div class="service-desc">
+              Concept development, copywriting, corporate & promotional videos,
+              broadcast production (TV/Radio), print production, direct mail,
+              collateral materials design, sales support tools, sales promotion,
+              signage & point-of-purchase.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Concept Dev</span
+              ><span class="service-tag">Broadcast TV/Radio</span
+              ><span class="service-tag">Print</span
+              ><span class="service-tag">Signage</span>
+            </div>
+          </div>
+
+          <!-- 2 PR & Promotion -->
+          <div
+            class="service-card reveal reveal-delay-2"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(139, 92, 246, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-purple">📣</div>
+            <div class="service-title">Public Relations & Promotion</div>
+            <div class="service-desc">
+              Trade & consumer media relations, press kits, media training,
+              event planning & promotions, crisis management, strategic
+              partnering, media relations, viral marketing, social media /
+              social networking, satellite press tours.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">PR</span
+              ><span class="service-tag">Event Planning</span
+              ><span class="service-tag">Crisis Mgmt</span
+              ><span class="service-tag">Social Networking</span>
+            </div>
+          </div>
+
+          <!-- 3 Internet Marketing -->
+          <div
+            class="service-card reveal reveal-delay-3"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(249, 115, 22, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-orange">🌐</div>
+            <div class="service-title">Internet Marketing & Multimedia</div>
+            <div class="service-desc">
+              Website design & development, systems & hosting, content
+              management systems (CMS), strategic consulting, SEO / SEM
+              strategy, online advertising, RSS feeds, Google Analytics, mobile
+              marketing, e-commerce development & management.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Web Design</span
+              ><span class="service-tag">CMS</span
+              ><span class="service-tag">SEO/SEM</span
+              ><span class="service-tag">E-commerce</span>
+            </div>
+          </div>
+
+          <!-- 4 Media Planning -->
+          <div
+            class="service-card reveal reveal-delay-1"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(236, 72, 153, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-pink">📺</div>
+            <div class="service-title">Media Planning</div>
+            <div class="service-desc">
+              Radio, television & print media, outdoor / billboards, digital &
+              online advertising, interactive marketing — delivering your
+              message across every relevant channel to maximise reach and
+              frequency.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">TV & Radio</span
+              ><span class="service-tag">Outdoor</span
+              ><span class="service-tag">Digital</span
+              ><span class="service-tag">Interactive</span>
+            </div>
+          </div>
+
+          <!-- 5 Account Management -->
+          <div
+            class="service-card reveal reveal-delay-2"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(139, 92, 246, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-purple">📋</div>
+            <div class="service-title">Account Management</div>
+            <div class="service-desc">
+              Strategic planning, brand positioning, marketing plan development,
+              project management, and deep research — ensuring every campaign is
+              rooted in insight and aligned to your business goals.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Strategic Planning</span
+              ><span class="service-tag">Brand Positioning</span
+              ><span class="service-tag">Research</span>
+            </div>
+          </div>
+
+          <!-- 6 Print Production -->
+          <div
+            class="service-card reveal reveal-delay-3"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(249, 115, 22, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-orange">🖨️</div>
+            <div class="service-title">Print Production</div>
+            <div class="service-desc">
+              Brochures, leaflets, newspapers & magazine ads, publication
+              inserts, direct mail, annual reports — crafted with precision
+              print management and quality control at every stage.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Brochures</span
+              ><span class="service-tag">Newspaper Ads</span
+              ><span class="service-tag">Direct Mail</span
+              ><span class="service-tag">Annual Reports</span>
+            </div>
+          </div>
+
+          <!-- 7 Agenda -->
+          <div
+            class="service-card reveal reveal-delay-1"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(236, 72, 153, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-pink">📅</div>
+            <div class="service-title">Agenda</div>
+            <div class="service-desc">
+              Celebrity appearances, speakers & entertainment, event personnel
+              coordination, safe & secure sponsorships, public relations,
+              fundraising campaigns, presentation development, social media
+              campaigns, budget management.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Celebrity Mgmt</span
+              ><span class="service-tag">Sponsorships</span
+              ><span class="service-tag">Fundraising</span
+              ><span class="service-tag">Budget Mgmt</span>
+            </div>
+          </div>
+
+          <!-- 8 Event Planning -->
+          <div
+            class="service-card reveal reveal-delay-2"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(139, 92, 246, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-purple">🎪</div>
+            <div class="service-title">Event Planning</div>
+            <div class="service-desc">
+              Coordination, logistics & accommodation, procurement of
+              contractors, hospitality marketing services, conduct research,
+              themes & décor, transportation, invitations & management of
+              attendees, site supervision, event evaluation & surveys.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Logistics</span
+              ><span class="service-tag">Hospitality</span
+              ><span class="service-tag">Décor</span
+              ><span class="service-tag">Surveys</span>
+            </div>
+          </div>
+
+          <!-- 9 Relationship Marketing -->
+          <div
+            class="service-card reveal reveal-delay-3"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(249, 115, 22, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-orange">🤝</div>
+            <div class="service-title">Relationship Marketing</div>
+            <div class="service-desc">
+              User group & program development, community & subscriber building,
+              database marketing, partner programs, collaborative marketing,
+              trade marketing, direct mail, direct marketing, direct response
+              campaigns.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Database Mktg</span
+              ><span class="service-tag">Partner Programs</span
+              ><span class="service-tag">Direct Mail</span
+              ><span class="service-tag">Community</span>
+            </div>
+          </div>
+
+          <!-- 10 Resource Library -->
+          <div
+            class="service-card reveal reveal-delay-1"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(236, 72, 153, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-pink">📚</div>
+            <div class="service-title">Resource Library</div>
+            <div class="service-desc">
+              Needs assessment, photography, videography, audio production,
+              identity & collateral assets, YouTube channel clips, archiving
+              solutions, and comprehensive style guides to keep your brand
+              consistent.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Photography</span
+              ><span class="service-tag">Video</span
+              ><span class="service-tag">Style Guides</span
+              ><span class="service-tag">Archiving</span>
+            </div>
+          </div>
+
+          <!-- 11 Mobile Advertising Van -->
+          <div
+            class="service-card reveal reveal-delay-2"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(139, 92, 246, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-purple">🚐</div>
+            <div class="service-title">Mobile Advertising Van</div>
+            <div class="service-desc">
+              Thematic poster display, vehicle decoration with moving material,
+              GPS-enabled tracking for vehicles, live streaming of
+              advertisements, software-based online recording of the programme
+              for maximum street-level impact.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">OOH</span
+              ><span class="service-tag">GPS Tracking</span
+              ><span class="service-tag">Live Streaming</span
+              ><span class="service-tag">Mobile Ads</span>
+            </div>
+          </div>
+
+          <!-- 12 Identity & Research -->
+          <div
+            class="service-card reveal reveal-delay-3"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(249, 115, 22, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-orange">🔬</div>
+            <div class="service-title">Identity & Research</div>
+            <div class="service-desc">
+              Logo design, creative gifts, signage, custom clothing &
+              illustrations. Research: customer tracking studies, attitude &
+              opinion tracking, growth opportunities, competitive analysis,
+              market analysis, and creative testing.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Logo</span
+              ><span class="service-tag">Market Research</span
+              ><span class="service-tag">Tracking Studies</span
+              ><span class="service-tag">Creative Testing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="about-visual reveal">
+        <div class="about-img-wrap">
+          <!-- Animated tech illustration -->
+          <svg viewBox="0 0 600 450" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.5" />
+                <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.5" />
+              </linearGradient>
+              <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.5" />
+                <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.5" />
+              </linearGradient>
+              <radialGradient id="rg1" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.3" />
+                <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+              </radialGradient>
+              <filter id="blur"><feGaussianBlur stdDeviation="3" /></filter>
+            </defs>
+            <!-- Background grid -->
+            <rect width="600" height="450" fill="url(#rg1)" />
+            <g stroke="rgba(59,130,246,0.15)" stroke-width="1">
+              <line x1="0" y1="75" x2="600" y2="75" />
+              <line x1="0" y1="150" x2="600" y2="150" />
+              <line x1="0" y1="225" x2="600" y2="225" />
+              <line x1="0" y1="300" x2="600" y2="300" />
+              <line x1="0" y1="375" x2="600" y2="375" />
+              <line x1="100" y1="0" x2="100" y2="450" />
+              <line x1="200" y1="0" x2="200" y2="450" />
+              <line x1="300" y1="0" x2="300" y2="450" />
+              <line x1="400" y1="0" x2="400" y2="450" />
+              <line x1="500" y1="0" x2="500" y2="450" />
+            </g>
+            <!-- Central hub -->
+            <circle
+              cx="300"
+              cy="225"
+              r="70"
+              fill="none"
+              stroke="url(#g1)"
+              stroke-width="2"
+            >
+              <animateTransform
+                attributeName="transform"
+                type="rotate"
+                from="0 300 225"
+                to="360 300 225"
+                dur="20s"
+                repeatCount="indefinite"
+              />
+            </circle>
+            <circle
+              cx="300"
+              cy="225"
+              r="50"
+              fill="rgba(59,130,246,0.08)"
+              stroke="url(#g2)"
+              stroke-width="1.5"
+              stroke-dasharray="8 4"
+            >
+              <animateTransform
+                attributeName="transform"
+                type="rotate"
+                from="360 300 225"
+                to="0 300 225"
+                dur="12s"
+                repeatCount="indefinite"
+              />
+            </circle>
+            <!-- Logo grid in center -->
+            <g transform="translate(274, 199)">
+              <rect
+                x="0"
+                y="0"
+                width="22"
+                height="22"
+                rx="4"
+                fill="#f97316"
+                opacity="0.8"
+              >
+                <animate
+                  attributeName="opacity"
+                  values="0.8;0.4;0.8"
+                  dur="2s"
+                  repeatCount="indefinite"
+                />
+              </rect>
+              <rect
+                x="26"
+                y="0"
+                width="22"
+                height="22"
+                rx="4"
+                fill="#ec4899"
+                opacity="0.8"
+              >
+                <animate
+                  attributeName="opacity"
+                  values="0.8;0.4;0.8"
+                  dur="2s"
+                  begin="0.3s"
+                  repeatCount="indefinite"
+                />
+              </rect>
+              <rect
+                x="0"
+                y="26"
+                width="22"
+                height="22"
+                rx="4"
+                fill="#8b5cf6"
+                opacity="0.8"
+              >
+                <animate
+                  attributeName="opacity"
+                  values="0.8;0.4;0.8"
+                  dur="2s"
+                  begin="0.6s"
+                  repeatCount="indefinite"
+                />
+              </rect>
+              <rect
+                x="26"
+                y="26"
+                width="22"
+                height="22"
+                rx="4"
+                fill="#3b82f6"
+                opacity="0.8"
+              >
+                <animate
+                  attributeName="opacity"
+                  values="0.8;0.4;0.8"
+                  dur="2s"
+                  begin="0.9s"
+                  repeatCount="indefinite"
+                />
+              </rect>
+            </g>
+            <!-- Orbiting nodes -->
+            <g>
+              <circle
+                cx="300"
+                cy="135"
+                r="10"
+                fill="#3b82f6"
+                filter="url(#blur)"
+                opacity="0.8"
+              >
+                <animateMotion dur="8s" repeatCount="indefinite">
+                  <mpath href="#orbit1" />
+                </animateMotion>
+              </circle>
+            </g>
+            <path id="orbit1" d="M300,135 A90,90 0 1,1 299,135" fill="none" />
+            <!-- Connector lines -->
+            <line
+              x1="100"
+              y1="100"
+              x2="230"
+              y2="200"
+              stroke="rgba(59,130,246,0.25)"
+              stroke-width="1"
+              stroke-dasharray="4 4"
+            >
+              <animate
+                attributeName="stroke-opacity"
+                values="0.25;0.6;0.25"
+                dur="3s"
+                repeatCount="indefinite"
+              />
+            </line>
+            <line
+              x1="500"
+              y1="100"
+              x2="370"
+              y2="200"
+              stroke="rgba(139,92,246,0.25)"
+              stroke-width="1"
+              stroke-dasharray="4 4"
+            >
+              <animate
+                attributeName="stroke-opacity"
+                values="0.25;0.6;0.25"
+                dur="3s"
+                begin="1s"
+                repeatCount="indefinite"
+              />
+            </line>
+            <line
+              x1="100"
+              y1="350"
+              x2="230"
+              y2="250"
+              stroke="rgba(6,182,212,0.25)"
+              stroke-width="1"
+              stroke-dasharray="4 4"
+            >
+              <animate
+                attributeName="stroke-opacity"
+                values="0.25;0.6;0.25"
+                dur="3s"
+                begin="2s"
+                repeatCount="indefinite"
+              />
+            </line>
+            <line
+              x1="500"
+              y1="350"
+              x2="370"
+              y2="250"
+              stroke="rgba(249,115,22,0.25)"
+              stroke-width="1"
+              stroke-dasharray="4 4"
+            >
+              <animate
+                attributeName="stroke-opacity"
+                values="0.25;0.6;0.25"
+                dur="3s"
+                begin="0.5s"
+                repeatCount="indefinite"
+              />
+            </line>
+            <!-- Corner nodes -->
+            <circle
+              cx="100"
+              cy="100"
+              r="18"
+              fill="rgba(59,130,246,0.15)"
+              stroke="rgba(59,130,246,0.5)"
+              stroke-width="1.5"
+            />
+            <text
+              x="100"
+              y="105"
+              text-anchor="middle"
+              fill="#3b82f6"
+              font-size="14"
+            >
+              🎨
+            </text>
+            <circle
+              cx="500"
+              cy="100"
+              r="18"
+              fill="rgba(139,92,246,0.15)"
+              stroke="rgba(139,92,246,0.5)"
+              stroke-width="1.5"
+            />
+            <text
+              x="500"
+              y="105"
+              text-anchor="middle"
+              fill="#8b5cf6"
+              font-size="14"
+            >
+              💻
+            </text>
+            <circle
+              cx="100"
+              cy="350"
+              r="18"
+              fill="rgba(6,182,212,0.15)"
+              stroke="rgba(6,182,212,0.5)"
+              stroke-width="1.5"
+            />
+            <text
+              x="100"
+              y="355"
+              text-anchor="middle"
+              fill="#06b6d4"
+              font-size="14"
+            >
+              📱
+            </text>
+            <circle
+              cx="500"
+              cy="350"
+              r="18"
+              fill="rgba(249,115,22,0.15)"
+              stroke="rgba(249,115,22,0.5)"
+              stroke-width="1.5"
+            />
+            <text
+              x="500"
+              y="355"
+              text-anchor="middle"
+              fill="#f97316"
+              font-size="14"
+            >
+              🚀
+            </text>
+            <!-- Data packets -->
+            <circle r="4" fill="#3b82f6">
+              <animateMotion dur="2.5s" repeatCount="indefinite">
+                <mpath href="#path1" />
+              </animateMotion>
+            </circle>
+            <path id="path1" d="M100,100 L230,200" fill="none" />
+            <circle r="4" fill="#8b5cf6">
+              <animateMotion dur="2.8s" repeatCount="indefinite" begin="1s">
+                <mpath href="#path2" />
+              </animateMotion>
+            </circle>
+            <path id="path2" d="M500,100 L370,200" fill="none" />
+          </svg>
+        </div>
+        <div class="about-badge">
+          <div class="about-badge-num">2025</div>
+          <div class="about-badge-text">Year Registered</div>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <div class="section-tag reveal">Our Story</div>
+        <h2 class="section-h2 reveal reveal-delay-1">
+          Building Digital <em>Futures</em> Together
+        </h2>
+        <p class="section-sub reveal reveal-delay-2">
+          Founded in 2025, Innovibe Pixels LLP was born from a shared passion
+          for technology and creativity. We're a team of designers, developers,
+          and marketers on a mission to help businesses thrive in the digital
+          age.
+        </p>
+        <div class="about-features">
+          <div class="about-feat reveal reveal-delay-1">
+            <div class="feat-icon si-blue">🎯</div>
+            <div>
+              <div class="feat-title">Results-Driven Approach</div>
+              <div class="feat-text">
+                Every project is laser-focused on measurable outcomes — traffic,
+                leads, conversions, and growth.
+              </div>
+            </div>
+          </div>
+          <div class="about-feat reveal reveal-delay-2">
+            <div class="feat-icon si-purple">🤝</div>
+            <div>
+              <div class="feat-title">Client Partnership</div>
+              <div class="feat-text">
+                We treat every client as a long-term partner, not just a
+                project. Your success is our success.
+              </div>
+            </div>
+          </div>
+          <div class="about-feat reveal reveal-delay-3">
+            <div class="feat-icon si-cyan">⚡</div>
+            <div>
+              <div class="feat-title">Cutting-Edge Technology</div>
+              <div class="feat-text">
+                We stay ahead of the curve — using the latest tools, frameworks,
+                and strategies to future-proof your digital presence.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- CLIENTS -->
+    <section id="clients">
+      <div class="clients-header reveal">
+        <div class="section-tag">Trusted By</div>
+        <h2 class="section-h2">Our <em>Partners</em> & Clients</h2>
+        <p class="section-sub" style="margin: 0 auto">
+          Proud to collaborate with innovative brands across technology,
+          marketing, and beyond — building lasting digital success together.
+        </p>
+      </div>
+
+      <div class="clients-tabs reveal reveal-delay-1">
+        <button class="client-tab active" onclick="switchTab(this, 'tech')">
+          🛠 Tech Clients
+        </button>
+        <button class="client-tab" onclick="switchTab(this, 'marketing')">
+          📣 Marketing Clients
+        </button>
+      </div>
+
+      <!-- TECH clients (IT SOLUTIONS) -->
+      <div id="tab-tech" class="reveal reveal-delay-2">
+        <div class="clients-track-wrap">
+          <div class="clients-track">
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/matrix.png"
+                alt="Matrix"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Matrix</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/rural development gc.png"
+                alt="Rural Development"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Rural Dev</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/up  govt logo gc.png"
+                alt="UP Government"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">UP Govt</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/urban development gc.jpg"
+                alt="Urban Development"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Urban Dev</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/water irrigation.jpg"
+                alt="Water Irrigation"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Water Irrig</span>
+            </div>
+            <!-- Duplicate for infinite loop -->
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/matrix.png"
+                alt="Matrix"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Matrix</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/rural development gc.png"
+                alt="Rural Development"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Rural Dev</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/up  govt logo gc.png"
+                alt="UP Government"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">UP Govt</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/urban development gc.jpg"
+                alt="Urban Development"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Urban Dev</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/water irrigation.jpg"
+                alt="Water Irrigation"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Water Irrig</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MARKETING clients (hidden by default) -->
+      <div
+        id="tab-marketing"
+        style="display: none"
+        class="reveal reveal-delay-2"
+      >
+        <div class="clients-track-wrap">
+          <div class="clients-track">
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165214.png"
+                alt="Client 1"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165233.png"
+                alt="Client 2"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165253.png"
+                alt="Client 3"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165306.png"
+                alt="Client 4"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165324.png"
+                alt="Client 5"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165415.png"
+                alt="Client 6"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165436.png"
+                alt="Client 7"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165451.png"
+                alt="Client 8"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165534.png"
+                alt="Client 9"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <!-- Duplicate for infinite loop -->
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165214.png"
+                alt="Client 1"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165233.png"
+                alt="Client 2"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165253.png"
+                alt="Client 3"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165306.png"
+                alt="Client 4"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165324.png"
+                alt="Client 5"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165415.png"
+                alt="Client 6"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165436.png"
+                alt="Client 7"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165451.png"
+                alt="Client 8"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165534.png"
+                alt="Client 9"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- PROCESS -->
+    <section id="process">
+      <div class="process-header reveal">
+        <div class="section-tag">How We Work</div>
+        <h2 class="section-h2">Our <em>Process</em></h2>
+        <p class="section-sub" style="margin: 0 auto">
+          A proven workflow that takes your project from concept to launch — on
+          time, on brand, and beyond expectations.
+        </p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step reveal reveal-delay-1">
+          <div class="step-num">01</div>
+          <div class="step-title">Discover</div>
+          <div class="step-desc">
+            Deep-dive into your goals, audience, and market to build a strategic
+            foundation.
+          </div>
+        </div>
+        <div class="process-step reveal reveal-delay-2">
+          <div class="step-num">02</div>
+          <div class="step-title">Strategize</div>
+          <div class="step-desc">
+            Craft a tailored roadmap combining design, tech, and marketing for
+            maximum impact.
+          </div>
+        </div>
+        <div class="process-step reveal reveal-delay-3">
+          <div class="step-num">03</div>
+          <div class="step-title">Create</div>
+          <div class="step-desc">
+            Build pixel-perfect designs and robust solutions with agile
+            execution and transparency.
+          </div>
+        </div>
+        <div class="process-step reveal reveal-delay-4">
+          <div class="step-num">04</div>
+          <div class="step-title">Launch</div>
+          <div class="step-desc">
+            Deploy, test, and go live — then continuously optimize for sustained
+            growth and performance.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="section-tag reveal">Contact Us</div>
+          <h2 class="section-h2 reveal reveal-delay-1">
+            Let's Build Something <em>Great</em>
+          </h2>
+          <p class="section-sub reveal reveal-delay-2">
+            Have a project in mind? Let's talk. We're always excited to
+            collaborate with ambitious brands and bold ideas.
+          </p>
+          <div class="contact-items">
+            <div class="contact-item reveal reveal-delay-1">
+              <div class="ci-icon">📧</div>
+              <div>
+                <div class="ci-label">Email Us</div>
+                <div class="ci-value">innovibepixels@gmail.com</div>
+              </div>
+            </div>
+            <div class="contact-item reveal reveal-delay-2">
+              <div class="ci-icon">📞</div>
+              <div>
+                <div class="ci-label">Call Us</div>
+                <div class="ci-value">+91 8318505626</div>
+              </div>
+            </div>
+            <div class="contact-item reveal reveal-delay-3">
+              <div class="ci-icon">📍</div>
+              <div>
+                <div class="ci-label">Office Address</div>
+                <div class="ci-value">
+                  2nd Floor, 204, Akriti Tower,<br />
+                  V.S. Marg, Lucknow – 226001,<br />
+                  Uttar Pradesh, India
+                </div>
+                <div
+                  style="
+                    width: 200px;
+                    height: 200px;
+                    margin-top: 12px;
+                    margin-left: auto;
+                    margin-right: auto;
+                  "
+                >
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3560.7291755397916!2d80.84459!3d26.84639!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bff95c9999999%3A0x1234567890!2sAkriti%20Tower%2C%20Lucknow!5e0!3m2!1sen!2sin!4v1234567890123"
+                    width="100%"
+                    height="100%"
+                    style="
+                      border: 0;
+                      border-radius: 50%;
+                      box-shadow: 0 8px 32px rgba(59, 130, 246, 0.3);
+                    "
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                  ></iframe>
+                </div>
+              </div>
+            </div>
+            <div class="contact-item reveal reveal-delay-4">
+              <div class="ci-icon">🕐</div>
+              <div>
+                <div class="ci-label">Response Time</div>
+                <div class="ci-value">Within 24 hours</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form reveal reveal-delay-2" id="contactForm">
+          <div class="form-inner" id="formInner">
+            <div class="form-title">Get in Touch 👋</div>
+            <div class="form-sub">
+              Fill out the form and we'll get back to you shortly.
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name</label>
+                <input type="text" placeholder="John" />
+              </div>
+              <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" placeholder="Doe" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="john@company.com" />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+91 00000 00000" />
+            </div>
+            <div class="form-group">
+              <label>Service Interested In</label>
+              <select>
+                <option value="" disabled selected>Select a service...</option>
+                <option>UI/UX Design</option>
+                <option>Web Development</option>
+                <option>Mobile App Development</option>
+                <option>Digital Marketing</option>
+                <option>Brand Identity</option>
+                <option>Growth Strategy</option>
+                <option>Full Package</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Your Message</label>
+              <textarea
+                placeholder="Tell us about your project, goals, and timeline..."
+              ></textarea>
+            </div>
+            <button class="submit-btn" onclick="handleSubmit()">
+              Send Message →
+            </button>
+          </div>
+          <div class="form-success" id="formSuccess">
+            <div class="check">✓</div>
+            <h3>Message Sent!</h3>
+            <p>
+              Thanks for reaching out. We'll get back to you within 24 hours.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">
+            <div class="logo-icon" style="width: 32px; height: 32px">
+              <div
+                class="logo-grid"
+                style="width: 22px; height: 22px; top: 5px; left: 1px"
+              >
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div
+                class="logo-swoosh"
+                style="width: 22px; height: 32px; top: 0; left: 8px"
+              ></div>
+            </div>
+            <span class="footer-logo-txt"
+              ><span>I</span>nnovibe Pixels LLP</span
+            >
+          </a>
+          <p class="footer-tagline">
+            Where pixels meet innovation. A full-service creative tech &
+            marketing studio registered in 2025.
+          </p>
+          <div class="footer-social">
+            <a class="social-btn" href="#" title="Twitter">𝕏</a>
+            <a class="social-btn" href="#" title="LinkedIn">in</a>
+            <a class="social-btn" href="#" title="Instagram">◉</a>
+            <a class="social-btn" href="#" title="Dribbble">◎</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">UI/UX Design</a></li>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Mobile Apps</a></li>
+            <li><a href="#services">Digital Marketing</a></li>
+            <li><a href="#services">Brand Identity</a></li>
+            <li><a href="#services">Growth Strategy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#clients">Our Clients</a></li>
+            <li><a href="#process">Our Process</a></li>
+            <li><a href="#contact">Careers</a></li>
+            <li><a href="#contact">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>
+              <a href="mailto:innovibepixels@gmail.com"
+                >innovibepixels@gmail.com</a
+              >
+            </li>
+            <li><a href="tel:+918318505626">+91 8318505626</a></li>
+            <li><a href="#contact">Get a Quote</a></li>
+            <li><a href="#contact">Support</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          © 2025–2026 <span>Innovibe Pixels LLP</span>. All rights reserved.
+          Registered in India 2025.
+        </div>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

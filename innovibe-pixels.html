@@ -1,0 +1,4668 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Innovibe Pixels LLP – Creative Tech & Marketing Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Outfit:wght@300;400;500;600&family=Changa+One:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #050d1a;
+        --bg2: #07111f;
+        --card: rgba(255, 255, 255, 0.04);
+        --border: rgba(255, 255, 255, 0.08);
+        --accent1: #3b82f6;
+        --accent2: #8b5cf6;
+        --accent3: #06b6d4;
+        --orange: #f97316;
+        --pink: #ec4899;
+        --text: #e2e8f0;
+        --muted: #64748b;
+        --glow1: rgba(59, 130, 246, 0.35);
+        --glow2: rgba(139, 92, 246, 0.3);
+      }
+
+      /* DAY THEME */
+      body.day-mode {
+        --bg: #f8f9fb;
+        --bg2: #f0f2f7;
+        --card: rgba(255, 255, 255, 0.7);
+        --border: rgba(30, 50, 100, 0.25);
+        --accent1: #1e50c8;
+        --accent2: #7c3aed;
+        --accent3: #0891b2;
+        --orange: #ea580c;
+        --pink: #db2777;
+        --text: #000000;
+        --muted: #1a1a1a;
+        --glow1: rgba(30, 80, 200, 0.2);
+        --glow2: rgba(124, 58, 237, 0.15);
+      }
+
+      /* CHANGA ONE FONT CLASSES */
+      .changa-one-regular {
+        font-family: "Changa One", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+      }
+
+      .changa-one-regular-italic {
+        font-family: "Changa One", sans-serif;
+        font-weight: 400;
+        font-style: italic;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        overflow-x: hidden;
+        cursor: none;
+        transition:
+          background 0.4s,
+          color 0.4s;
+      }
+
+      /* Syne font for headings in night mode only */
+      body:not(.day-mode) .hero-h1,
+      body:not(.day-mode) .section-h2,
+      body:not(.day-mode) .service-title {
+        font-family: "Syne", sans-serif;
+      }
+
+      /* DAY MODE BACKGROUND ADJUSTMENTS */
+      body.day-mode .hero-bg {
+        background:
+          radial-gradient(
+            ellipse 80% 60% at 50% 0%,
+            rgba(30, 80, 200, 0.1) 0%,
+            transparent 70%
+          ),
+          radial-gradient(
+            ellipse 60% 80% at 80% 50%,
+            rgba(124, 58, 237, 0.08) 0%,
+            transparent 60%
+          ),
+          radial-gradient(
+            ellipse 40% 40% at 20% 80%,
+            rgba(8, 145, 178, 0.06) 0%,
+            transparent 60%
+          ),
+          #f8f9fb !important;
+      }
+
+      body.day-mode .hero-grid {
+        background-image:
+          linear-gradient(rgba(30, 80, 200, 0.05) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(30, 80, 200, 0.05) 1px, transparent 1px);
+      }
+
+      body.day-mode .orb1 {
+        background: rgba(30, 80, 200, 0.12) !important;
+      }
+
+      body.day-mode .orb2 {
+        background: rgba(124, 58, 237, 0.1) !important;
+      }
+
+      body.day-mode .orb3 {
+        background: rgba(8, 145, 178, 0.08) !important;
+      }
+
+      body.day-mode .star {
+        background: #1f2937 !important;
+      }
+
+      body.day-mode .circuit-svg {
+        opacity: 0.15;
+      }
+
+      body.day-mode nav {
+        background: rgba(248, 249, 251, 0.8);
+        border-bottom-color: rgba(30, 50, 100, 0.12);
+      }
+
+      body.day-mode .nav-wordmark {
+        color: #000000;
+      }
+
+      body.day-mode .nav-wordmark span {
+        color: #1e50c8;
+        text-shadow: 0 0 10px rgba(30, 80, 200, 0.3);
+      }
+
+      body.day-mode .nav-links a {
+        color: #334155;
+      }
+
+      body.day-mode .nav-links a:hover {
+        color: #000000;
+      }
+
+      body.day-mode .hero-h1 {
+        color: #1f2937;
+      }
+
+      body.day-mode .hero-sub {
+        color: #6b7280;
+      }
+
+      body.day-mode .section-h2 {
+        color: #000000 !important;
+        font-family: "Changa One", sans-serif;
+        letter-spacing: 0.05em;
+      }
+
+      body.day-mode .section-sub {
+        color: #6b7280;
+      }
+
+      body.day-mode .service-title {
+        color: #1f2937;
+      }
+
+      body.day-mode footer {
+        background: linear-gradient(135deg, #1e3a8a 0%, #5b21b6 40%, #7c3aed 70%, #ec4899 100%);
+        border-top-color: rgba(30, 50, 100, 0.3);
+      }
+
+      body.day-mode footer h4,
+      body.day-mode .footer-logo-txt,
+      body.day-mode .footer-copy,
+      body.day-mode .footer-legal a,
+      body.day-mode .footer-col ul li a,
+      body.day-mode .footer-tagline {
+        color: #ffffff !important;
+      }
+
+      body.day-mode .footer-social {
+        gap: 10px;
+      }
+
+      body.day-mode .social-btn {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: rgba(255, 255, 255, 0.2);
+        color: #ffffff;
+      }
+
+      body.day-mode .social-btn:hover {
+        background: rgba(255, 255, 255, 0.2);
+        border-color: rgba(255, 255, 255, 0.3);
+        color: #ffffff;
+        box-shadow: 0 0 14px rgba(255, 255, 255, 0.2);
+      }
+
+      /* THEME TOGGLE BUTTON */
+      .theme-toggle {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 16px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s;
+        color: var(--text);
+        font-size: 1.2rem;
+        margin-left: 12px;
+        position: relative;
+      }
+
+      .theme-toggle:hover {
+        border-color: var(--accent1);
+        background: rgba(59, 130, 246, 0.08);
+        box-shadow: 0 0 12px rgba(59, 130, 246, 0.15);
+      }
+
+      .theme-toggle span {
+        font-size: 0.8rem;
+        color: var(--muted);
+        transition: all 0.3s;
+      }
+
+      @media (max-width: 768px) {
+        .theme-toggle span {
+          display: none;
+        }
+      }
+
+      /* DAY MODE TEXT ADJUSTMENTS */
+      body.day-mode .hero-badge {
+        background: rgba(30, 80, 200, 0.12);
+        border-color: rgba(30, 80, 200, 0.3);
+        color: #1e50c8;
+      }
+
+      body.day-mode .hero-badge::before {
+        background: #1e50c8;
+        box-shadow: 0 0 8px rgba(30, 80, 200, 0.5);
+      }
+
+      body.day-mode .about-feat:hover {
+        border-color: rgba(30, 80, 200, 0.5);
+        background: rgba(255, 255, 255, 0.8);
+      }
+
+      body.day-mode .feat-icon {
+        background: rgba(30, 80, 200, 0.15) !important
+        background: #0891b2;
+        box-shadow: 0 0 8px rgba(8, 145, 178, 0.4);
+      }
+
+      body.day-mode .section-tag {
+        color: #1e50c8;
+      }
+
+      body.day-mode .section-tag::before {
+        background: linear-gradient(90deg, #1e50c8, transparent);
+      }
+
+      body.day-mode .service-desc,
+      body.day-mode .feat-text,
+      body.day-mode .step-desc,
+      body.day-mode .ci-label,
+      body.day-mode .footer-tagline {
+        color: #1a1a1a !important;
+      }
+
+      body.day-mode .hero-sub,
+      body.day-mode .section-sub {
+        color: #000000 !important;
+      }
+
+      body.day-mode .about-feat {
+        background: rgba(255, 255, 255, 0.6);
+        border: 1px solid rgba(30, 80, 200, 0.35);
+      }
+
+      body.day-mode .about-feat:hover {
+        border-color: rgba(30, 80, 200, 0.5);
+        background: rgba(30, 80, 200, 0.88);
+      }
+
+      body.day-mode .feat-title {
+        color: #000000 !important;
+      }
+
+      body.day-mode .feat-text {
+        color: #1a1a1a !important;
+      }
+
+      body.day-mode .about-feat:hover .feat-title,
+      body.day-mode .about-feat:hover .feat-text,
+      body.day-mode .about-feat:hover .feat-icon {
+        color: #000000 !important;
+      }
+
+      body.day-mode .feat-icon {
+        background: rgba(30, 80, 200, 0.15) !important;
+        color: #1e50c8 !important;
+      }
+
+
+
+      body.day-mode .form-group input,
+      body.day-mode .form-group textarea,
+      body.day-mode .form-group select {
+        background: rgba(255, 255, 255, 0.9);
+        border: 1.5px solid rgba(30, 80, 200, 0.35);
+        color: #000000;
+      }
+
+      body.day-mode .form-group input::placeholder,
+      body.day-mode .form-group textarea::placeholder {
+        color: #999999;
+      }
+
+      body.day-mode .form-group input:focus,
+      body.day-mode .form-group textarea:focus,
+      body.day-mode .form-group select:focus {
+        border-color: #1e50c8;
+        background: rgba(255, 255, 255, 1);
+        box-shadow:
+          0 0 0 3px rgba(30, 80, 200, 0.15),
+          0 0 20px rgba(30, 80, 200, 0.2);
+      }
+
+      body.day-mode .form-group label {
+        color: #000000 !important;
+      }
+
+      body.day-mode .form-group select option {
+        background: #ffffff;
+        color: #000000;
+      }
+
+      /* SERVICE CARDS IN DAY MODE - ADD VISIBLE BORDERS */
+      body.day-mode .service-card {
+        background: rgba(255, 255, 255, 0.75);
+        border: 1.5px solid rgba(30, 80, 200, 0.35) !important;
+      }
+
+      /* DAY MODE - IT GRID GRADIENTS */
+      body.day-mode .it-grid .service-card {
+        background: linear-gradient(135deg, rgba(30, 80, 200, 0.12), rgba(8, 145, 178, 0.12)) !important;
+        border-color: rgba(30, 80, 200, 0.35) !important;
+      }
+
+      body.day-mode .it-grid .service-card:hover {
+        background: linear-gradient(135deg, rgba(30, 80, 200, 0.95), rgba(30, 80, 200, 0.88)) !important;
+        border-color: rgba(30, 80, 200, 0.8) !important;
+      }
+
+      /* DAY MODE - MARKETING GRID GRADIENTS */
+      body.day-mode .mkt-grid .service-card {
+        background: linear-gradient(135deg, rgba(219, 39, 119, 0.12), rgba(234, 88, 12, 0.12)) !important;
+        border-color: rgba(219, 39, 119, 0.3) !important;
+      }
+
+      body.day-mode .mkt-grid .service-card:hover {
+        background: linear-gradient(135deg, rgba(219, 39, 119, 0.88), rgba(234, 88, 12, 0.88)) !important;
+        border-color: rgba(219, 39, 119, 0.7) !important;
+      }
+
+      body.day-mode .service-card:hover {
+        border-color: rgba(30, 80, 200, 0.6) !important;
+      }
+
+      body.day-mode .service-card:hover .service-title,
+      body.day-mode .service-card:hover .service-desc {
+        color: #ffffff !important;
+      }
+
+      body.day-mode .service-card:hover .service-tag {
+        background: rgba(255, 255, 255, 0.2);
+        border-color: rgba(255, 255, 255, 0.4);
+        color: #ffffff !important;
+        box-shadow: 0 0 12px rgba(30, 80, 200, 0.5), inset 0 0 8px rgba(255, 255, 255, 0.2);
+        text-shadow: 0 0 8px rgba(30, 80, 200, 0.6);
+      }
+
+      /* CLIENT LOGOS IN DAY MODE */
+      body.day-mode .client-logo {
+        background: rgba(255, 255, 255, 0.7);
+        border: 1px solid rgba(30, 80, 200, 0.3);
+      }
+
+      body.day-mode .client-logo span {
+        color: #000000;
+      }
+
+      body.day-mode .client-logo:hover {
+        border-color: rgba(30, 80, 200, 0.55);
+        background: rgba(30, 80, 200, 0.15) !important;
+        box-shadow: 0 0 20px rgba(30, 80, 200, 0.25);
+      }
+
+      body.day-mode .client-logo:hover span {
+        color: #1e50c8;
+      }
+
+      /* CONTACT ITEMS IN DAY MODE */
+      body.day-mode .contact-item {
+        background: rgba(255, 255, 255, 0.7);
+        border: 1px solid rgba(30, 80, 200, 0.3) !important;
+      }
+
+      body.day-mode .contact-item:hover {
+        border-color: rgba(30, 80, 200, 0.5) !important;
+        background: rgba(30, 80, 200, 0.88);
+        box-shadow: 0 4px 20px rgba(30, 80, 200, 0.35) !important;
+      }
+
+      body.day-mode .contact-item:hover .ci-label,
+      body.day-mode .contact-item:hover .ci-value {
+        color: #000000 !important;
+      }
+
+      body.day-mode .ci-value {
+        color: #000000 !important;
+      }
+
+      body.day-mode .ci-icon {
+        background: rgba(30, 80, 200, 0.15) !important;
+        color: #1e50c8 !important;
+      }
+
+      /* PROCESS STEPS IN DAY MODE */
+      body.day-mode .step-num {
+        background: rgba(255, 255, 255, 0.8);
+        border: 1.5px solid rgba(30, 80, 200, 0.3);
+        color: #1e50c8;
+      }
+
+      body.day-mode .process-step:hover .step-num {
+        background: linear-gradient(135deg, #1e50c8, #0891b2);
+        border-color: transparent;
+        color: #ffffff;
+      }
+
+      body.day-mode .step-title {
+        color: #000000 !important;
+      }
+
+      body.day-mode .process-step:hover .step-title,
+      body.day-mode .process-step:hover .step-desc {
+        color: #000000 !important;
+      }
+
+      /* BUTTONS IN DAY MODE */
+      body.day-mode .btn-primary,
+      body.day-mode .btn-it,
+      body.day-mode .btn-mkt,
+      body.day-mode .submit-btn {
+        box-shadow: 0 0 20px rgba(30, 80, 200, 0.25) !important;
+      }
+
+      body.day-mode .btn-outline,
+      body.day-mode .btn-ghost-sm {
+        border-color: rgba(30, 80, 200, 0.4);
+        color: #000000;
+      }
+
+      body.day-mode .btn-outline:hover,
+      body.day-mode .btn-ghost-sm:hover {
+        border-color: #1e50c8;
+        color: #1e50c8;
+        background: rgba(30, 80, 200, 0.05);
+      }
+
+      /* STAT CARDS IN DAY MODE */
+      body.day-mode .stat-card {
+        background: rgba(255, 255, 255, 0.7);
+        border-color: rgba(30, 80, 200, 0.3);
+      }
+
+      body.day-mode .stat-card:hover {
+        border-color: rgba(30, 80, 200, 0.5);
+        background: rgba(30, 80, 200, 0.88);
+        box-shadow: 0 8px 30px rgba(30, 80, 200, 0.35) !important;
+      }
+
+      body.day-mode .stat-card:hover .stat-num,
+      body.day-mode .stat-card:hover .stat-label {
+        color: #ffffff !important;
+      }
+
+      body.day-mode .stat-num {
+        color: #000000;
+      }
+
+      body.day-mode .stat-label {
+        color: #666666;
+      }
+
+      /* TABS IN DAY MODE */
+      body.day-mode .client-tab {
+        border-color: rgba(30, 80, 200, 0.3);
+        color: #334155;
+      }
+
+      body.day-mode .client-tab:hover,
+      body.day-mode .client-tab.active {
+        color: #ffffff;
+      }
+
+      /* MINI CARDS IN HERO */
+      body.day-mode .mini-card {
+        background: rgba(255, 255, 255, 0.6);
+        border: 1px solid rgba(30, 80, 200, 0.3);
+      }
+
+      body.day-mode .mini-card:hover {
+        border-color: rgba(30, 80, 200, 0.5);
+        background: rgba(30, 80, 200, 0.85);
+      }
+
+      body.day-mode .mini-title {
+        color: #000000;
+      }
+
+      body.day-mode .mini-desc {
+        color: #666666;
+      }
+
+      /* CONTACT FORM IN DAY MODE */
+      body.day-mode .contact-form {
+        background: rgba(255, 255, 255, 0.8);
+        border-color: rgba(30, 80, 200, 0.3);
+      }
+
+      body.day-mode .contact-form:hover {
+        border-color: rgba(30, 80, 200, 0.5);
+        background: rgba(255, 255, 255, 0.95);
+      }
+
+      body.day-mode .form-title {
+        color: #000000 !important;
+        font-family: "Changa One", sans-serif;
+        letter-spacing: 0.05em;
+      }\n\n      body.day-mode .form-sub {
+        color: #666666 !important;
+      }
+
+      /* ABOUT IMAGE IN DAY MODE */
+      body.day-mode .about-img-wrap {
+        background: linear-gradient(135deg, rgba(30, 80, 200, 0.1), rgba(124, 58, 237, 0.1)) !important;
+        border-color: rgba(30, 80, 200, 0.3);
+      }
+
+      body.day-mode .about-badge {
+        background: linear-gradient(135deg, #1e50c8, #7c3aed) !important;
+        box-shadow: 0 8px 32px rgba(30, 80, 200, 0.25) !important;
+      }
+
+      body.day-mode .about-badge-num,
+      body.day-mode .about-badge-text {
+        color: #ffffff !important;
+      }
+
+      .cursor {
+        width: 12px;
+        height: 12px;
+        background: var(--accent1);
+        border-radius: 50%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+        z-index: 9999;
+        transform: translate(-50%, -50%);
+        transition:
+          transform 0.1s,
+          width 0.3s,
+          height 0.3s,
+          background 0.3s;
+        mix-blend-mode: screen;
+      }
+      .cursor-ring {
+        width: 36px;
+        height: 36px;
+        border: 1.5px solid rgba(59, 130, 246, 0.6);
+        border-radius: 50%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+        z-index: 9998;
+        transform: translate(-50%, -50%);
+        transition: all 0.18s ease;
+      }
+      body:has(a:hover) .cursor,
+      body:has(button:hover) .cursor {
+        width: 20px;
+        height: 20px;
+        background: var(--accent2);
+      }
+      body:has(a:hover) .cursor-ring,
+      body:has(button:hover) .cursor-ring {
+        width: 52px;
+        height: 52px;
+        border-color: var(--accent2);
+      }
+
+      /* SCROLLBAR */
+      ::-webkit-scrollbar {
+        width: 4px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--bg);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--accent1);
+        border-radius: 2px;
+      }
+
+      body.day-mode ::-webkit-scrollbar-track {
+        background: #f8f9fb;
+      }
+
+      body.day-mode ::-webkit-scrollbar-thumb {
+        background: #1e50c8;
+      }
+
+      /* NAV */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 5vw;
+        height: 72px;
+        background: rgba(5, 13, 26, 0.7);
+        backdrop-filter: blur(20px) saturate(1.5);
+        border-bottom: 1px solid var(--border);
+        transition: box-shadow 0.3s;
+      }
+      nav.scrolled {
+        box-shadow: 0 4px 40px rgba(59, 130, 246, 0.12);
+      }
+
+      .nav-logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+      }
+      .logo-image {
+        width: 40px;
+        height: 40px;
+        object-fit: contain;
+        flex-shrink: 0;
+      }
+      .nav-wordmark {
+        font-family: "Syne", sans-serif;
+        font-weight: 800;
+        font-size: 1.25rem;
+        color: #fff;
+        letter-spacing: -0.02em;
+      }
+      .nav-wordmark span {
+        color: #3b82f6;
+        text-shadow: 0 0 10px rgba(59, 130, 246, 0.6);
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 2rem;
+        list-style: none;
+      }
+      .nav-links a {
+        text-decoration: none;
+        color: var(--muted);
+        font-size: 0.875rem;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+        transition: color 0.2s;
+        position: relative;
+      }
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        bottom: -4px;
+        left: 0;
+        right: 100%;
+        height: 1.5px;
+        background: linear-gradient(90deg, var(--accent1), var(--accent2));
+        transition: right 0.3s ease;
+      }
+      .nav-links a:hover {
+        color: #fff;
+      }
+      .nav-links a:hover::after {
+        right: 0;
+      }
+
+      .nav-cta {
+        padding: 8px 20px;
+        background: linear-gradient(135deg, var(--accent1), var(--accent2));
+        border: none;
+        border-radius: 8px;
+        color: #fff;
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        font-size: 0.85rem;
+        cursor: pointer;
+        text-decoration: none;
+        transition:
+          opacity 0.2s,
+          transform 0.2s,
+          box-shadow 0.2s;
+        box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+      }
+      .nav-cta:hover {
+        opacity: 0.9;
+        transform: translateY(-1px);
+        box-shadow: 0 4px 28px rgba(59, 130, 246, 0.5);
+      }
+
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+      }
+      .hamburger span {
+        width: 24px;
+        height: 2px;
+        background: var(--text);
+        border-radius: 2px;
+        transition: all 0.3s;
+      }
+
+      /* HERO */
+      #hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+        padding: 100px 5vw 60px;
+      }
+
+      /* Realistic space/tech background */
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(
+            ellipse 80% 60% at 50% 0%,
+            rgba(59, 130, 246, 0.18) 0%,
+            transparent 70%
+          ),
+          radial-gradient(
+            ellipse 60% 80% at 80% 50%,
+            rgba(139, 92, 246, 0.12) 0%,
+            transparent 60%
+          ),
+          radial-gradient(
+            ellipse 40% 40% at 20% 80%,
+            rgba(6, 182, 212, 0.1) 0%,
+            transparent 60%
+          ),
+          #050d1a;
+      }
+      .hero-grid {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(59, 130, 246, 0.07) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(59, 130, 246, 0.07) 1px, transparent 1px);
+        background-size: 60px 60px;
+        mask-image: radial-gradient(
+          ellipse 80% 80% at 50% 50%,
+          black 30%,
+          transparent 100%
+        );
+        animation: gridDrift 20s linear infinite;
+      }
+      @keyframes gridDrift {
+        from {
+          background-position: 0 0;
+        }
+        to {
+          background-position: 0 60px;
+        }
+      }
+
+      /* Floating orbs */
+      .orb {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(80px);
+        animation: orbFloat 8s ease-in-out infinite;
+        pointer-events: none;
+      }
+      .orb1 {
+        width: 400px;
+        height: 400px;
+        background: rgba(59, 130, 246, 0.18);
+        top: -80px;
+        right: 10%;
+        animation-delay: 0s;
+      }
+      .orb2 {
+        width: 300px;
+        height: 300px;
+        background: rgba(139, 92, 246, 0.15);
+        bottom: 10%;
+        left: 5%;
+        animation-delay: 3s;
+      }
+      .orb3 {
+        width: 200px;
+        height: 200px;
+        background: rgba(6, 182, 212, 0.12);
+        top: 40%;
+        right: 3%;
+        animation-delay: 6s;
+      }
+      @keyframes orbFloat {
+        0%,
+        100% {
+          transform: translateY(0) scale(1);
+        }
+        50% {
+          transform: translateY(-30px) scale(1.05);
+        }
+      }
+
+      /* Particle stars */
+      .stars {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+      }
+      .star {
+        position: absolute;
+        border-radius: 50%;
+        background: #fff;
+        animation: twinkle var(--dur, 3s) ease-in-out infinite;
+        animation-delay: var(--del, 0s);
+      }
+      @keyframes twinkle {
+        0%,
+        100% {
+          opacity: 0.1;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 0.9;
+          transform: scale(1.3);
+        }
+      }
+
+      /* Circuit lines */
+      .circuit-svg {
+        position: absolute;
+        right: 0;
+        top: 0;
+        width: 50%;
+        height: 100%;
+        opacity: 0.08;
+        pointer-events: none;
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: 760px;
+        text-align: left;
+      }
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 14px;
+        background: rgba(59, 130, 246, 0.1);
+        border: 1px solid rgba(59, 130, 246, 0.3);
+        border-radius: 100px;
+        font-size: 0.78rem;
+        font-weight: 500;
+        color: var(--accent3);
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        margin-bottom: 28px;
+        animation: fadeUp 0.8s 0.1s both;
+      }
+      .hero-badge::before {
+        content: "";
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--accent3);
+        box-shadow: 0 0 8px var(--accent3);
+        animation: blink 2s ease-in-out infinite;
+      }
+      @keyframes blink {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.3;
+        }
+      }
+
+      .hero-h1 {
+        font-family: "Changa One", sans-serif;
+        font-size: clamp(2.6rem, 6vw, 5rem);
+        font-weight: 400;
+        line-height: 1.05;
+        letter-spacing: -0.03em;
+        margin-bottom: 24px;
+        animation: fadeUp 0.8s 0.3s both;
+      }
+      .hero-h1 .line2 {
+        display: block;
+        background: linear-gradient(
+          135deg,
+          var(--accent1),
+          var(--accent2),
+          var(--accent3)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        animation: gradientShift 4s linear infinite;
+        background-size: 200%;
+      }
+      @keyframes gradientShift {
+        0% {
+          background-position: 0% 50%;
+        }
+        100% {
+          background-position: 200% 50%;
+        }
+      }
+
+      .hero-sub {
+        font-size: clamp(1rem, 2vw, 1.2rem);
+        color: var(--muted);
+        line-height: 1.7;
+        max-width: 580px;
+        margin-bottom: 40px;
+        font-weight: 300;
+        animation: fadeUp 0.8s 0.5s both;
+      }
+
+      .hero-btns {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+        animation: fadeUp 0.8s 0.7s both;
+      }
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 14px 32px;
+        background: linear-gradient(135deg, var(--accent1), var(--accent2));
+        border: none;
+        border-radius: 10px;
+        color: #fff;
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        font-size: 1rem;
+        cursor: pointer;
+        text-decoration: none;
+        transition: all 0.3s;
+        box-shadow: 0 0 30px rgba(59, 130, 246, 0.4);
+        position: relative;
+        overflow: hidden;
+      }
+      .btn-primary::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.1),
+          transparent
+        );
+        opacity: 0;
+        transition: opacity 0.3s;
+      }
+      .btn-primary:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 40px rgba(59, 130, 246, 0.6);
+      }
+      .btn-primary:hover::before {
+        opacity: 1;
+      }
+
+      .btn-outline {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 14px 32px;
+        background: transparent;
+        border: 1.5px solid var(--border);
+        border-radius: 10px;
+        color: var(--text);
+        font-family: "Syne", sans-serif;
+        font-weight: 600;
+        font-size: 1rem;
+        cursor: pointer;
+        text-decoration: none;
+        transition: all 0.3s;
+      }
+      .btn-outline:hover {
+        border-color: var(--accent1);
+        color: var(--accent1);
+        box-shadow: 0 0 20px rgba(59, 130, 246, 0.2);
+        transform: translateY(-2px);
+      }
+
+      .hero-right {
+        position: absolute;
+        right: 5vw;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        animation: fadeLeft 1s 0.9s both;
+      }
+      @keyframes fadeLeft {
+        from {
+          opacity: 0;
+          transform: translateY(-50%) translateX(60px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(-50%) translateX(0);
+        }
+      }
+
+      .stat-card {
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 18px 24px;
+        backdrop-filter: blur(12px);
+        text-align: right;
+        transition: all 0.3s;
+        position: relative;
+        overflow: hidden;
+      }
+      .stat-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 14px;
+        background: linear-gradient(
+          135deg,
+          rgba(59, 130, 246, 0.08),
+          transparent
+        );
+        opacity: 0;
+        transition: opacity 0.3s;
+      }
+      .stat-card:hover {
+        transform: translateY(-4px) scale(1.02);
+        border-color: rgba(59, 130, 246, 0.4);
+        box-shadow: 0 8px 30px rgba(59, 130, 246, 0.2);
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.12), rgba(139, 92, 246, 0.1)) !important;
+      }
+      .stat-card:hover::before {
+        opacity: 1;
+      }
+      .stat-num {
+        font-family: "Syne", sans-serif;
+        font-size: 2rem;
+        font-weight: 800;
+        color: #fff;
+        line-height: 1;
+      }
+      .stat-num span {
+        color: var(--accent1);
+      }
+      .stat-label {
+        font-size: 0.78rem;
+        color: var(--muted);
+        margin-top: 4px;
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* SCROLL INDICATOR */
+      .scroll-hint {
+        position: absolute;
+        bottom: 32px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        color: var(--muted);
+        font-size: 0.75rem;
+        letter-spacing: 0.1em;
+        animation: fadeUp 1s 1.2s both;
+        z-index: 2;
+      }
+      .scroll-hint .mouse {
+        width: 22px;
+        height: 36px;
+        border: 2px solid var(--muted);
+        border-radius: 11px;
+        display: flex;
+        justify-content: center;
+        padding-top: 6px;
+      }
+      .scroll-hint .wheel {
+        width: 3px;
+        height: 7px;
+        background: var(--accent1);
+        border-radius: 2px;
+        animation: scroll 1.8s ease-in-out infinite;
+      }
+      @keyframes scroll {
+        0%,
+        100% {
+          transform: translateY(0);
+          opacity: 1;
+        }
+        60% {
+          transform: translateY(8px);
+          opacity: 0;
+        }
+      }
+
+      /* SECTIONS COMMON */
+      section {
+        padding: 100px 5vw;
+      }
+      .section-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--accent1);
+        margin-bottom: 16px;
+      }
+      .section-tag::before {
+        content: "";
+        width: 30px;
+        height: 1.5px;
+        background: linear-gradient(90deg, var(--accent1), transparent);
+      }
+      .section-h2 {
+        font-family: "Syne", sans-serif;
+        font-size: clamp(2rem, 4vw, 3.2rem);
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        line-height: 1.1;
+        margin-bottom: 16px;
+        color: #fff;
+      }
+      .section-h2 em {
+        font-style: normal;
+        background: linear-gradient(135deg, var(--accent1), var(--accent2));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .section-sub {
+        color: var(--muted);
+        font-size: 1.05rem;
+        line-height: 1.7;
+        max-width: 560px;
+      }
+
+      /* SERVICES */
+      #services {
+        background: var(--bg2);
+      }
+      .services-header {
+        text-align: center;
+        margin-bottom: 60px;
+      }
+      .services-header .section-sub {
+        margin: 0 auto;
+      }
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 24px;
+      }
+      .service-card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(18px) saturate(140%);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 20px;
+        padding: 36px 30px;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        cursor: default;
+      }
+      .service-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 20px;
+        background: var(
+          --card-glow,
+          linear-gradient(135deg, rgba(59, 130, 246, 0.08), transparent)
+        );
+        opacity: 0;
+        transition: opacity 0.4s;
+      }
+      .service-card::after {
+        content: "";
+        position: absolute;
+        inset: -1px;
+        border-radius: 20px;
+        background: var(
+          --card-border,
+          linear-gradient(
+            135deg,
+            rgba(59, 130, 246, 0.5),
+            rgba(139, 92, 246, 0.5)
+          )
+        );
+        z-index: -1;
+        opacity: 0;
+        transition: opacity 0.4s;
+      }
+      .service-card:hover {
+        transform: translateY(-10px) scale(1.02);
+        box-shadow:
+          0 0 25px rgba(59, 130, 246, 0.35),
+          0 10px 50px rgba(0, 0, 0, 0.5);
+        border-color: rgba(59, 130, 246, 0.5);
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(139, 92, 246, 0.15)) !important;
+      }
+      .service-card:hover::before {
+        opacity: 1;
+      }
+      .service-card:hover::after {
+        opacity: 1;
+      }
+
+      .service-card:hover .service-icon {
+        background: #ffffff !important;
+        color: #3b82f6 !important;
+      }
+
+      .service-icon {
+        width: 52px;
+        height: 52px;
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.6rem;
+        margin-bottom: 20px;
+        position: relative;
+      }
+      .service-icon::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 14px;
+        animation: iconGlow 3s ease-in-out infinite;
+      }
+      @keyframes iconGlow {
+        0%,
+        100% {
+          box-shadow: 0 0 12px currentColor;
+        }
+        50% {
+          box-shadow: 0 0 28px currentColor;
+        }
+      }
+
+      .si-blue {
+        background: rgba(59, 130, 246, 0.15);
+        color: var(--accent1);
+      }
+      .si-purple {
+        background: rgba(139, 92, 246, 0.15);
+        color: var(--accent2);
+      }
+      .si-cyan {
+        background: rgba(6, 182, 212, 0.15);
+        color: var(--accent3);
+      }
+      .si-orange {
+        background: rgba(249, 115, 22, 0.15);
+        color: var(--orange);
+      }
+      .si-pink {
+        background: rgba(236, 72, 153, 0.15);
+        color: var(--pink);
+      }
+      .si-green {
+        background: rgba(34, 197, 94, 0.15);
+        color: #22c55e;
+      }
+
+      .service-title {
+        font-family: "Syne", sans-serif;
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: #fff;
+        margin-bottom: 10px;
+      }
+      .service-desc {
+        color: var(--muted);
+        font-size: 0.9rem;
+        line-height: 1.65;
+      }
+      .service-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 18px;
+      }
+      .service-tag {
+        padding: 3px 10px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--border);
+        border-radius: 100px;
+        font-size: 0.72rem;
+        color: var(--muted);
+        transition: all 0.2s;
+      }
+      .service-card:hover .service-tag {
+        border-color: rgba(59, 130, 246, 0.3);
+        color: var(--accent3);
+      }
+
+      /* ABOUT */
+      #about {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        align-items: center;
+      }
+      .about-visual {
+        position: relative;
+      }
+      .about-img-wrap {
+        width: 100%;
+        aspect-ratio: 4/3;
+        border-radius: 24px;
+        overflow: hidden;
+        position: relative;
+        background: linear-gradient(
+          135deg,
+          rgba(59, 130, 246, 0.2),
+          rgba(139, 92, 246, 0.2)
+        );
+        border: 1px solid var(--border);
+      }
+      /* Animated tech visual in about */
+      .about-img-wrap svg {
+        width: 100%;
+        height: 100%;
+      }
+      .about-badge {
+        position: absolute;
+        bottom: -20px;
+        right: -20px;
+        background: linear-gradient(135deg, var(--accent1), var(--accent2));
+        border-radius: 16px;
+        padding: 20px 24px;
+        box-shadow: 0 8px 32px rgba(59, 130, 246, 0.4);
+      }
+      .about-badge-num {
+        font-family: "Syne", sans-serif;
+        font-size: 2rem;
+        font-weight: 800;
+        color: #fff;
+        line-height: 1;
+      }
+      .about-badge-text {
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.8);
+        margin-top: 4px;
+      }
+
+      .about-features {
+        margin-top: 32px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .about-feat {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        padding: 16px;
+        border-radius: 12px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        transition: all 0.3s;
+      }
+      .about-feat:hover {
+        border-color: rgba(59, 130, 246, 0.4);
+        transform: translateX(6px);
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.08)) !important;
+      }
+
+      .about-feat:hover .feat-icon {
+        background: #ffffff !important;
+        color: #3b82f6 !important;
+      }
+      .feat-icon {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.1rem;
+        flex-shrink: 0;
+      }
+      .feat-title {
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        font-size: 0.95rem;
+        color: #fff;
+      }
+      .feat-text {
+        font-size: 0.85rem;
+        color: var(--muted);
+        margin-top: 3px;
+      }
+
+      /* CLIENTS */
+      #clients {
+        background: var(--bg2);
+        text-align: center;
+      }
+      .clients-header {
+        margin-bottom: 50px;
+      }
+      .clients-tabs {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        margin-bottom: 40px;
+        flex-wrap: wrap;
+      }
+      .client-tab {
+        padding: 8px 20px;
+        border-radius: 100px;
+        border: 1.5px solid var(--border);
+        background: transparent;
+        color: var(--muted);
+        font-family: "Syne", sans-serif;
+        font-weight: 600;
+        font-size: 0.85rem;
+        cursor: pointer;
+        transition: all 0.3s;
+      }
+      .client-tab.active,
+      .client-tab:hover {
+        background: linear-gradient(135deg, var(--accent1), var(--accent2));
+        border-color: transparent;
+        color: #fff;
+        box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+      }
+      .clients-track-wrap {
+        overflow: hidden;
+        position: relative;
+      }
+      .clients-track-wrap::before,
+      .clients-track-wrap::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 100px;
+        z-index: 2;
+      }
+      .clients-track-wrap::before {
+        left: 0;
+        background: linear-gradient(90deg, var(--bg2), transparent);
+      }
+      .clients-track-wrap::after {
+        right: 0;
+        background: linear-gradient(-90deg, var(--bg2), transparent);
+      }
+
+      .clients-track {
+        display: flex;
+        gap: 24px;
+        animation: marquee 28s linear infinite;
+        width: max-content;
+      }
+      .clients-track:hover {
+        animation-play-state: paused;
+      }
+      @keyframes marquee {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(-50%);
+        }
+      }
+
+      .client-logo {
+        border-radius: 14px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s;
+        padding: 12px 18px;
+        position: relative;
+        overflow: hidden;
+      }
+      .client-logo:hover {
+        border-color: rgba(59, 130, 246, 0.5);
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(139, 92, 246, 0.12)) !important;
+        box-shadow: 0 0 20px rgba(59, 130, 246, 0.2);
+        transform: translateY(-4px);
+      }
+      .client-logo img {
+        max-width: 85%;
+        max-height: 70%;
+        object-fit: contain;
+      }
+      .client-logo span {
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        font-size: 0.9rem;
+        color: var(--muted);
+        transition: color 0.3s;
+        text-align: center;
+        letter-spacing: 0.02em;
+      }
+      .client-logo:hover span {
+        color: #fff;
+      }
+
+      /* TECH clients second row */
+      .clients-track2 {
+        display: flex;
+        gap: 24px;
+        animation: marquee2 32s linear infinite;
+        width: max-content;
+        margin-top: 20px;
+      }
+      @keyframes marquee2 {
+        from {
+          transform: translateX(-50%);
+        }
+        to {
+          transform: translateX(0);
+        }
+      }
+
+      /* PROCESS */
+      #process {
+        text-align: center;
+      }
+      .process-header {
+        margin-bottom: 60px;
+      }
+      .process-steps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 0;
+        position: relative;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+      .process-steps::before {
+        content: "";
+        position: absolute;
+        top: 36px;
+        left: 10%;
+        right: 10%;
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--accent1),
+          var(--accent2),
+          var(--accent3),
+          transparent
+        );
+        opacity: 0.4;
+      }
+      .process-step {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0 20px;
+        position: relative;
+      }
+      .step-num {
+        width: 72px;
+        height: 72px;
+        border-radius: 50%;
+        background: var(--card);
+        border: 1.5px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Syne", sans-serif;
+        font-size: 1.4rem;
+        font-weight: 800;
+        color: var(--accent1);
+        margin-bottom: 20px;
+        transition: all 0.3s;
+        position: relative;
+        z-index: 1;
+      }
+      .process-step:hover .step-num {
+        background: linear-gradient(135deg, var(--accent1), var(--accent2));
+        border-color: transparent;
+        color: #fff;
+        box-shadow: 0 0 30px rgba(59, 130, 246, 0.5);
+        transform: scale(1.1);
+      }
+      .step-title {
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        font-size: 1rem;
+        color: #fff;
+        margin-bottom: 8px;
+      }
+      .step-desc {
+        font-size: 0.85rem;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      /* CONTACT */
+      #contact {
+        background: var(--bg2);
+      }
+      .contact-wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 60px;
+        align-items: start;
+      }
+      .contact-info {
+      }
+      .contact-items {
+        margin-top: 36px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .contact-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        padding: 16px 18px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        transition: all 0.3s;
+      }
+      .contact-item:hover {
+        border-color: rgba(59, 130, 246, 0.4);
+        transform: translateX(4px);
+        box-shadow: 0 4px 20px rgba(59, 130, 246, 0.15);
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.12), rgba(139, 92, 246, 0.1)) !important;
+      }
+
+      .contact-item:hover .ci-icon {
+        background: #ffffff !important;
+        color: #3b82f6 !important;
+      }
+      .ci-icon {
+        width: 42px;
+        height: 42px;
+        border-radius: 10px;
+        background: rgba(59, 130, 246, 0.1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.1rem;
+        flex-shrink: 0;
+        color: var(--accent1);
+      }
+      .ci-label {
+        font-size: 0.75rem;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-bottom: 3px;
+      }
+      .ci-value {
+        font-weight: 500;
+        color: #fff;
+        font-size: 0.95rem;
+      }
+
+      /* FORM */
+      .contact-form {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 40px;
+        position: relative;
+        overflow: hidden;
+      }
+      .contact-form::before {
+        content: "";
+        position: absolute;
+        top: -80px;
+        right: -80px;
+        width: 250px;
+        height: 250px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(59, 130, 246, 0.12),
+          transparent 70%
+        );
+        pointer-events: none;
+      }
+
+      .contact-form:hover {
+        border-color: rgba(59, 130, 246, 0.4);
+        box-shadow: 0 4px 20px rgba(59, 130, 246, 0.15);
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.08), rgba(139, 92, 246, 0.06)) !important;
+      }
+
+      .form-title {
+        font-family: "Syne", sans-serif;
+        font-size: 1.4rem;
+        font-weight: 800;
+        color: #fff;
+        margin-bottom: 6px;
+      }
+      .form-sub {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin-bottom: 28px;
+      }
+      .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+      .form-group {
+        margin-bottom: 18px;
+        position: relative;
+      }
+      .form-group label {
+        display: block;
+        font-size: 0.8rem;
+        color: var(--muted);
+        margin-bottom: 8px;
+        font-weight: 500;
+        letter-spacing: 0.04em;
+      }
+      .form-group input,
+      .form-group textarea,
+      .form-group select {
+        width: 100%;
+        background: rgba(255, 255, 255, 0.04);
+        border: 1.5px solid var(--border);
+        border-radius: 10px;
+        padding: 12px 16px;
+        color: #fff;
+        font-family: "DM Sans", sans-serif;
+        font-size: 0.95rem;
+        transition: all 0.3s;
+        outline: none;
+        appearance: none;
+      }
+      .form-group input::placeholder,
+      .form-group textarea::placeholder {
+        color: rgba(255, 255, 255, 0.2);
+      }
+      .form-group input:focus,
+      .form-group textarea:focus,
+      .form-group select:focus {
+        border-color: var(--accent1);
+        background: rgba(59, 130, 246, 0.06);
+        box-shadow:
+          0 0 0 3px rgba(59, 130, 246, 0.12),
+          0 0 20px rgba(59, 130, 246, 0.1);
+      }
+      .form-group textarea {
+        min-height: 110px;
+        resize: vertical;
+      }
+      .form-group select {
+        color: rgba(255, 255, 255, 0.5);
+      }
+      .form-group select option {
+        background: #0d1b2e;
+        color: #fff;
+      }
+
+      .submit-btn {
+        width: 100%;
+        padding: 14px;
+        background: linear-gradient(135deg, var(--accent1), var(--accent2));
+        border: none;
+        border-radius: 12px;
+        color: #fff;
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: all 0.3s;
+        box-shadow: 0 0 30px rgba(59, 130, 246, 0.35);
+        position: relative;
+        overflow: hidden;
+      }
+      .submit-btn::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.15),
+          transparent
+        );
+        opacity: 0;
+        transition: opacity 0.3s;
+      }
+      .submit-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 40px rgba(59, 130, 246, 0.55);
+      }
+      .submit-btn:hover::before {
+        opacity: 1;
+      }
+      .submit-btn:active {
+        transform: scale(0.98);
+      }
+
+      /* Success state */
+      .form-success {
+        display: none;
+        text-align: center;
+        padding: 40px 0;
+      }
+      .form-success .check {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--accent1), var(--accent2));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.8rem;
+        margin: 0 auto 16px;
+        box-shadow: 0 0 30px rgba(59, 130, 246, 0.5);
+        animation: popIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+      }
+      @keyframes popIn {
+        from {
+          transform: scale(0);
+        }
+        to {
+          transform: scale(1);
+        }
+      }
+      .form-success h3 {
+        font-family: "Syne", sans-serif;
+        font-size: 1.4rem;
+        font-weight: 800;
+        color: #fff;
+        margin-bottom: 8px;
+      }
+      .form-success p {
+        color: var(--muted);
+      }
+
+      /* FOOTER */
+      footer {
+        background: linear-gradient(135deg, #0f0f2e 0%, #1a0a2e 35%, #2d1b4e 70%, #4a1a5c 100%);
+        border-top: 1px solid var(--border);
+        padding: 60px 5vw 32px;
+      }
+      .footer-top {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr 1fr;
+        gap: 40px;
+        padding-bottom: 48px;
+        border-bottom: 1px solid var(--border);
+        margin-bottom: 32px;
+      }
+      .footer-brand {
+      }
+      .footer-logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 16px;
+        text-decoration: none;
+      }
+      .footer-logo-txt {
+        font-family: "Syne", sans-serif;
+        font-weight: 800;
+        font-size: 1.2rem;
+        color: #fff;
+      }
+      .footer-logo-txt span {
+        color: var(--accent1);
+      }
+      .footer-tagline {
+        color: var(--muted);
+        font-size: 0.9rem;
+        line-height: 1.6;
+        max-width: 280px;
+        margin-bottom: 20px;
+      }
+      .footer-social {
+        display: flex;
+        gap: 10px;
+      }
+      .social-btn {
+        width: 36px;
+        height: 36px;
+        border-radius: 8px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.9rem;
+        cursor: pointer;
+        text-decoration: none;
+        transition: all 0.3s;
+        color: var(--muted);
+      }
+      .social-btn:hover {
+        background: var(--accent1);
+        border-color: var(--accent1);
+        color: #fff;
+        box-shadow: 0 0 14px rgba(59, 130, 246, 0.4);
+        transform: translateY(-2px);
+      }
+
+      .footer-col h4 {
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        font-size: 0.9rem;
+        color: #fff;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        margin-bottom: 16px;
+      }
+      .footer-col ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+      }
+      .footer-col ul li a {
+        text-decoration: none;
+        color: var(--muted);
+        font-size: 0.88rem;
+        transition:
+          color 0.2s,
+          transform 0.2s;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+      }
+      .footer-col ul li a:hover {
+        color: var(--accent1);
+      }
+
+      .footer-bottom {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .footer-copy {
+        color: var(--muted);
+        font-size: 0.83rem;
+      }
+      .footer-copy span {
+        color: var(--accent1);
+      }
+      .footer-legal {
+        display: flex;
+        gap: 20px;
+      }
+      .footer-legal a {
+        color: var(--muted);
+        font-size: 0.83rem;
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+      .footer-legal a:hover {
+        color: var(--accent1);
+      }
+
+      /* REVEAL ANIMATIONS */
+      .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition:
+          opacity 0.7s ease,
+          transform 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: none;
+      }
+      .reveal-delay-1 {
+        transition-delay: 0.1s;
+      }
+      .reveal-delay-2 {
+        transition-delay: 0.2s;
+      }
+      .reveal-delay-3 {
+        transition-delay: 0.3s;
+      }
+      .reveal-delay-4 {
+        transition-delay: 0.4s;
+      }
+      .reveal-delay-5 {
+        transition-delay: 0.5s;
+      }
+
+      /* GLOWING DIVIDER */
+      .glow-line {
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--accent1),
+          var(--accent2),
+          var(--accent3),
+          transparent
+        );
+        margin: 0;
+        opacity: 0.4;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 1100px) {
+        .hero-right {
+          display: none;
+        }
+        #about {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        .contact-wrapper {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (max-width: 768px) {
+        .nav-links,
+        .nav-cta {
+          display: none;
+        }
+        .theme-toggle {
+          margin-left: 0;
+        }
+        .hamburger {
+          display: flex;
+        }
+        .hero-h1 {
+          font-size: 2.4rem;
+        }
+        .footer-top {
+          grid-template-columns: 1fr 1fr;
+        }
+        .form-row {
+          grid-template-columns: 1fr;
+        }
+        .process-steps::before {
+          display: none;
+        }
+        .about-badge {
+          right: 0;
+          bottom: -10px;
+        }
+      }
+      @media (max-width: 480px) {
+        .footer-top {
+          grid-template-columns: 1fr;
+        }
+        .footer-bottom {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        section {
+          padding: 70px 5vw;
+        }
+      }
+
+      /* Mobile nav */
+      .mobile-nav {
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: 99;
+        background: rgba(5, 13, 26, 0.97);
+        backdrop-filter: blur(20px);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 24px;
+      }
+      .mobile-nav.open {
+        display: flex;
+      }
+      .mobile-nav a {
+        font-family: "Syne", sans-serif;
+        font-size: 1.8rem;
+        font-weight: 800;
+        color: #fff;
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+      .mobile-nav a:hover {
+        color: var(--accent1);
+      }
+      .close-nav {
+        position: absolute;
+        top: 20px;
+        right: 5vw;
+        font-size: 2rem;
+        color: var(--muted);
+        cursor: pointer;
+        transition: color 0.2s;
+        background: none;
+        border: none;
+      }
+      .close-nav:hover {
+        color: #fff;
+      }
+
+      /* NUMBER COUNTER */
+      .count-num {
+        display: inline-block;
+      }
+
+      /* ===== HERO TOGGLE PANEL ===== */
+      .hero-toggle-wrap {
+        margin-top: 44px;
+        animation: fadeUp 0.8s 0.7s both;
+      }
+
+      .toggle-pills {
+        display: inline-flex;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 5px;
+        gap: 4px;
+        margin-bottom: 28px;
+        backdrop-filter: blur(10px);
+      }
+      .toggle-pill {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 22px;
+        border-radius: 10px;
+        border: none;
+        background: transparent;
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        font-size: 0.9rem;
+        color: var(--muted);
+        cursor: pointer;
+        transition: all 0.35s cubic-bezier(0.23, 1, 0.32, 1);
+        position: relative;
+        white-space: nowrap;
+      }
+      .toggle-pill .pill-icon {
+        font-size: 1.1rem;
+        transition: transform 0.3s;
+      }
+      .toggle-pill:hover {
+        color: #fff;
+      }
+      .toggle-pill.active {
+        color: #fff;
+        box-shadow: 0 4px 20px rgba(59, 130, 246, 0.35);
+      }
+      .toggle-pill.active.it {
+        background: linear-gradient(135deg, #3b82f6, #06b6d4);
+      }
+      .toggle-pill.active.mkt {
+        background: linear-gradient(135deg, #ec4899, #8b5cf6);
+      }
+      .toggle-pill.active .pill-icon {
+        transform: scale(1.2) rotate(-5deg);
+      }
+
+      /* Panel container */
+      .hero-panels {
+        position: relative;
+        min-height: 240px;
+      }
+      .hero-panel {
+        display: none;
+        opacity: 0;
+        transform: translateY(16px);
+        transition:
+          opacity 0.4s ease,
+          transform 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+      }
+      .hero-panel.active {
+        display: block;
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .hero-panel.animating {
+        display: block;
+      }
+
+      /* Mini service cards inside hero panel */
+      .mini-services {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+      @media (max-width: 640px) {
+        .mini-services {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      .mini-card {
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 14px 16px;
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        transition: all 0.3s;
+        cursor: default;
+        position: relative;
+        overflow: hidden;
+      }
+      .mini-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 12px;
+        opacity: 0;
+        transition: opacity 0.3s;
+      }
+      .it-panel .mini-card {
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.08), rgba(6, 182, 212, 0.08)) !important;
+        border-color: rgba(59, 130, 246, 0.25);
+      }
+      .it-panel .mini-card::before {
+        background: linear-gradient(
+          135deg,
+          rgba(59, 130, 246, 0.1),
+          transparent
+        );
+      }
+      .it-panel .mini-card:hover {
+        border-color: rgba(59, 130, 246, 0.45);
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.95), rgba(6, 182, 212, 0.95)) !important;
+        box-shadow: 0 6px 24px rgba(59, 130, 246, 0.35);
+      }
+      .it-panel .mini-card:hover .mini-title,
+      .it-panel .mini-card:hover .mini-desc,
+      .it-panel .mini-card:hover .mini-icon {
+        color: #ffffff !important;
+      }
+
+      .mkt-panel .mini-card {
+        background: linear-gradient(135deg, rgba(236, 72, 153, 0.08), rgba(249, 115, 22, 0.08)) !important;
+        border-color: rgba(236, 72, 153, 0.25);
+      }
+      .mkt-panel .mini-card::before {
+        background: linear-gradient(
+          135deg,
+          rgba(236, 72, 153, 0.1),
+          transparent
+        );
+      }
+      .mkt-panel .mini-card:hover {
+        border-color: rgba(236, 72, 153, 0.45);
+        background: linear-gradient(135deg, rgba(236, 72, 153, 0.95), rgba(249, 115, 22, 0.95)) !important;
+        box-shadow: 0 6px 24px rgba(236, 72, 153, 0.35);
+      }
+      .mkt-panel .mini-card:hover .mini-title,
+      .mkt-panel .mini-card:hover .mini-desc,
+      .mkt-panel .mini-card:hover .mini-icon {
+        color: #ffffff !important;
+      }
+
+      .mini-card:hover {
+        transform: translateY(-3px);
+      }
+      .mini-card:hover::before {
+        opacity: 1;
+      }
+
+      .mini-icon {
+        font-size: 1.4rem;
+        line-height: 1;
+        flex-shrink: 0;
+        margin-top: 1px;
+        color: var(--text);
+      }
+      .mini-title {
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        font-size: 0.82rem;
+        color: #fff;
+        line-height: 1.3;
+        margin-bottom: 3px;
+      }
+      .mini-desc {
+        font-size: 0.75rem;
+        color: var(--muted);
+        line-height: 1.5;
+      }
+
+      .panel-cta-row {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .btn-it {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 26px;
+        background: linear-gradient(135deg, #3b82f6, #06b6d4);
+        border: none;
+        border-radius: 10px;
+        color: #fff;
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        font-size: 0.92rem;
+        cursor: pointer;
+        text-decoration: none;
+        transition: all 0.3s;
+        box-shadow: 0 0 24px rgba(59, 130, 246, 0.35);
+      }
+      .btn-it:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 32px rgba(59, 130, 246, 0.55);
+      }
+
+      .btn-mkt {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 26px;
+        background: linear-gradient(135deg, #ec4899, #8b5cf6);
+        border: none;
+        border-radius: 10px;
+        color: #fff;
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        font-size: 0.92rem;
+        cursor: pointer;
+        text-decoration: none;
+        transition: all 0.3s;
+        box-shadow: 0 0 24px rgba(236, 72, 153, 0.35);
+      }
+      .btn-mkt:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 32px rgba(236, 72, 153, 0.55);
+      }
+
+      .btn-ghost-sm {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 12px 20px;
+        background: transparent;
+        border: 1.5px solid var(--border);
+        border-radius: 10px;
+        color: var(--muted);
+        font-family: "Syne", sans-serif;
+        font-weight: 600;
+        font-size: 0.9rem;
+        cursor: pointer;
+        text-decoration: none;
+        transition: all 0.3s;
+      }
+      .btn-ghost-sm:hover {
+        border-color: rgba(255, 255, 255, 0.3);
+        color: #fff;
+      }
+
+      /* ===== SERVICES SECTION REVAMP ===== */
+      .services-toggle-bar {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        margin-bottom: 40px;
+        flex-wrap: wrap;
+      }
+      .svc-tab {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 28px;
+        border-radius: 50px;
+        border: 1.5px solid var(--border);
+        background: transparent;
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        font-size: 0.9rem;
+        color: var(--muted);
+        cursor: pointer;
+        transition: all 0.3s;
+      }
+      .svc-tab:hover {
+        border-color: rgba(255, 255, 255, 0.2);
+        color: #fff;
+      }
+      .svc-tab.active.it-tab {
+        background: linear-gradient(135deg, #3b82f6, #06b6d4);
+        border-color: transparent;
+        color: #fff;
+        box-shadow: 0 0 22px rgba(59, 130, 246, 0.35);
+      }
+      .svc-tab.active.mkt-tab {
+        background: linear-gradient(135deg, #ec4899, #8b5cf6);
+        border-color: transparent;
+        color: #fff;
+        box-shadow: 0 0 22px rgba(236, 72, 153, 0.35);
+      }
+
+      .svc-panel {
+        display: none;
+      }
+      .svc-panel.active {
+        display: block;
+      }
+
+      /* IT panel — blue gradient backgrounds */
+      .it-grid .service-card {
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(6, 182, 212, 0.15)) !important;
+        border-color: rgba(59, 130, 246, 0.4);
+      }
+
+      .it-grid .service-card:hover {
+        border-color: rgba(59, 130, 246, 0.45);
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.3), rgba(6, 182, 212, 0.3)) !important;
+      }
+
+      /* Marketing panel — pink/orange gradient accents */
+      .mkt-grid .service-card {
+        background: linear-gradient(135deg, rgba(236, 72, 153, 0.15), rgba(249, 115, 22, 0.15)) !important;
+        border-color: rgba(236, 72, 153, 0.3);
+      }
+
+      .mkt-grid .service-card:hover {
+        border-color: rgba(236, 72, 153, 0.4);
+        background: linear-gradient(135deg, rgba(236, 72, 153, 0.3), rgba(249, 115, 22, 0.3)) !important;
+      }
+      .mkt-grid .service-card:hover .service-tag {
+        border-color: rgba(236, 72, 153, 0.3);
+        color: #f472b6;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Custom cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobileNav">
+      <button class="close-nav" onclick="closeMobileNav()">✕</button>
+      <a href="#hero" onclick="closeMobileNav()">Home</a>
+      <a href="#services" onclick="closeMobileNav()">Services</a>
+      <a href="#about" onclick="closeMobileNav()">About</a>
+      <a href="#clients" onclick="closeMobileNav()">Clients</a>
+      <a href="#process" onclick="closeMobileNav()">Process</a>
+      <a href="#contact" onclick="closeMobileNav()">Contact</a>
+    </div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+      <a href="#hero" class="nav-logo">
+        <img src="innovibe logo.png" alt="Innovibe Pixels" class="logo-image" />
+        <span class="nav-wordmark"><span>I</span>nnovibe Pixels</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#clients">Clients</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button
+        class="theme-toggle"
+        onclick="toggleTheme()"
+        title="Toggle day/night mode"
+      >
+        <span id="themeIcon">🌙</span>
+      </button>
+      <a href="#contact" class="nav-cta">Get in Touch</a>
+      <div
+        class="hamburger"
+        onclick="document.getElementById('mobileNav').classList.add('open')"
+      >
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-grid"></div>
+      <div class="stars" id="stars"></div>
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+
+      <!-- Circuit SVG -->
+      <svg
+        class="circuit-svg"
+        viewBox="0 0 600 800"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <g stroke="#3b82f6" stroke-width="1" fill="none">
+          <path d="M100 0 L100 100 L200 100 L200 200 L400 200" />
+          <path d="M300 0 L300 150 L450 150 L450 300 L600 300" />
+          <path d="M500 100 L500 250 L350 250 L350 400 L600 400" />
+          <path d="M150 300 L150 500 L300 500 L300 700" />
+          <path d="M450 400 L450 600 L550 600" />
+          <circle cx="100" cy="100" r="5" fill="#3b82f6" />
+          <circle cx="200" cy="200" r="5" fill="#3b82f6" />
+          <circle cx="300" cy="150" r="5" fill="#8b5cf6" />
+          <circle cx="450" cy="300" r="5" fill="#8b5cf6" />
+          <circle cx="150" cy="500" r="5" fill="#06b6d4" />
+          <circle cx="300" cy="500" r="5" fill="#06b6d4" />
+          <circle cx="450" cy="600" r="5" fill="#3b82f6" />
+          <rect x="80" y="220" width="40" height="24" rx="4" />
+          <rect x="280" y="330" width="40" height="24" rx="4" />
+          <rect x="420" y="450" width="40" height="24" rx="4" />
+        </g>
+      </svg>
+
+      <div class="hero-content">
+        <div class="hero-badge">Est. 2025 · Tech & Marketing Studio</div>
+        <h1 class="hero-h1 changa-one-regular">
+          Where Pixels Meet<br />
+          <span class="line2">Innovation & Growth</span>
+        </h1>
+        <p class="hero-sub">
+          Innovibe Pixels LLP is a full-service creative tech and marketing
+          studio — crafting digital experiences that captivate, convert, and
+          elevate brands to the next level.
+        </p>
+        <!-- HERO TOGGLE -->
+        <div class="hero-toggle-wrap">
+          <div class="toggle-pills">
+            <button
+              class="toggle-pill it active"
+              onclick="switchHeroPanel('it', this)"
+            >
+              <span class="pill-icon">💻</span> IT Solutions
+            </button>
+            <button
+              class="toggle-pill mkt"
+              onclick="switchHeroPanel('mkt', this)"
+            >
+              <span class="pill-icon">📣</span> Digital Marketing
+            </button>
+          </div>
+
+          <div class="hero-panels">
+            <!-- IT SOLUTIONS PANEL -->
+            <div class="hero-panel it-panel active" id="panel-it">
+              <div class="mini-services">
+                <div class="mini-card">
+                  <div class="mini-icon">🌐</div>
+                  <div>
+                    <div class="mini-title">Web Development</div>
+                    <div class="mini-desc">
+                      Custom websites & web apps built with React, Next.js &
+                      Node
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">📱</div>
+                  <div>
+                    <div class="mini-title">Mobile Apps</div>
+                    <div class="mini-desc">
+                      iOS & Android apps with Flutter & React Native
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">🎨</div>
+                  <div>
+                    <div class="mini-title">UI/UX Design</div>
+                    <div class="mini-desc">
+                      Figma-based research-led interface design
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">☁️</div>
+                  <div>
+                    <div class="mini-title">Cloud & DevOps</div>
+                    <div class="mini-desc">
+                      AWS, GCP infrastructure & CI/CD pipelines
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">🔒</div>
+                  <div>
+                    <div class="mini-title">Cybersecurity</div>
+                    <div class="mini-desc">
+                      Security audits, pen testing & hardening
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">🤖</div>
+                  <div>
+                    <div class="mini-title">AI Integration</div>
+                    <div class="mini-desc">
+                      LLM, automation & AI-powered product features
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="panel-cta-row">
+                <a
+                  href="#services"
+                  class="btn-it"
+                  onclick="switchSvcTab(event, 'it')"
+                >
+                  Explore IT Services →
+                </a>
+                <a href="#contact" class="btn-ghost-sm">Book a Tech Call</a>
+              </div>
+            </div>
+
+            <!-- DIGITAL MARKETING PANEL -->
+            <div class="hero-panel mkt-panel" id="panel-mkt">
+              <div class="mini-services">
+                <div class="mini-card">
+                  <div class="mini-icon">🎨</div>
+                  <div>
+                    <div class="mini-title">Creative, Design & Production</div>
+                    <div class="mini-desc">
+                      Concept development, broadcast production, print &
+                      collateral design
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">📣</div>
+                  <div>
+                    <div class="mini-title">Public Relations & Promotion</div>
+                    <div class="mini-desc">
+                      Trade & consumer media, event planning, social media /
+                      social networking
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">🌐</div>
+                  <div>
+                    <div class="mini-title">
+                      Internet Marketing & Multimedia
+                    </div>
+                    <div class="mini-desc">
+                      Web design, CMS, SEO/SEM strategy, mobile marketing &
+                      e-commerce
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">📺</div>
+                  <div>
+                    <div class="mini-title">Media Planning</div>
+                    <div class="mini-desc">
+                      Radio, TV, print, outdoor, digital & online, interactive
+                      marketing
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">📋</div>
+                  <div>
+                    <div class="mini-title">Account Management</div>
+                    <div class="mini-desc">
+                      Strategic planning, brand positioning, marketing plan
+                      development & research
+                    </div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-icon">🖨️</div>
+                  <div>
+                    <div class="mini-title">Print Production</div>
+                    <div class="mini-desc">
+                      Brochures, newsletters, publications, direct mail & annual
+                      reports
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="panel-cta-row">
+                <a
+                  href="#services"
+                  class="btn-mkt"
+                  onclick="switchSvcTab(event, 'mkt')"
+                >
+                  Explore All 12 Services →
+                </a>
+                <a href="#contact" class="btn-ghost-sm">Get a Free Audit</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats floating right -->
+      <div class="hero-right">
+        <div class="stat-card">
+          <div class="stat-num">
+            <span class="count-num" data-target="60">0</span><span>+</span>
+          </div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">
+            <span class="count-num" data-target="20">0</span><span>+</span>
+          </div>
+          <div class="stat-label">Govt Clients</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">
+            <span class="count-num" data-target="98">0</span><span>%</span>
+          </div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+      </div>
+
+      <div class="scroll-hint">
+        <span>SCROLL</span>
+        <div class="mouse"><div class="wheel"></div></div>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="services-header reveal">
+        <div class="section-tag">What We Do</div>
+        <h2 class="section-h2">Our <em>Expert</em> Services</h2>
+        <p class="section-sub">
+          Two powerhouse divisions. One seamless studio. Choose your path below.
+        </p>
+      </div>
+
+      <!-- Tab switcher -->
+      <div class="services-toggle-bar reveal reveal-delay-1">
+        <button
+          class="svc-tab it-tab active"
+          id="svcTabIt"
+          onclick="switchSvcTabBtn('it')"
+        >
+          💻 &nbsp; IT Solutions
+        </button>
+        <button
+          class="svc-tab mkt-tab"
+          id="svcTabMkt"
+          onclick="switchSvcTabBtn('mkt')"
+        >
+          📣 &nbsp; Digital Marketing
+        </button>
+      </div>
+
+      <!-- IT SOLUTIONS panel -->
+      <div class="svc-panel active" id="svcPanelIt">
+        <div class="services-grid it-grid">
+          <div
+            class="service-card reveal reveal-delay-1"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(59, 130, 246, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-blue">🌐</div>
+            <div class="service-title">Web Development</div>
+            <div class="service-desc">
+              Full-stack websites and web applications engineered for
+              performance, scalability, and stunning user experience using the
+              latest frameworks.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">React</span
+              ><span class="service-tag">Next.js</span
+              ><span class="service-tag">Node.js</span
+              ><span class="service-tag">MongoDB</span>
+            </div>
+          </div>
+          <div
+            class="service-card reveal reveal-delay-2"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(6, 182, 212, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-cyan">📱</div>
+            <div class="service-title">Mobile App Development</div>
+            <div class="service-desc">
+              Cross-platform iOS and Android applications with native
+              performance, fluid animations, and seamless backend integration.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Flutter</span
+              ><span class="service-tag">React Native</span
+              ><span class="service-tag">iOS</span
+              ><span class="service-tag">Android</span>
+            </div>
+          </div>
+          <div
+            class="service-card reveal reveal-delay-3"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(139, 92, 246, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-purple">🎨</div>
+            <div class="service-title">UI/UX Design</div>
+            <div class="service-desc">
+              Research-backed, pixel-perfect interface design that solves real
+              user problems while looking absolutely outstanding.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Figma</span
+              ><span class="service-tag">Prototyping</span
+              ><span class="service-tag">UX Research</span>
+            </div>
+          </div>
+          <div
+            class="service-card reveal reveal-delay-1"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(34, 197, 94, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-green">☁️</div>
+            <div class="service-title">Cloud & DevOps</div>
+            <div class="service-desc">
+              Robust cloud infrastructure on AWS & GCP with automated CI/CD
+              pipelines, containerisation, and 99.9% uptime SLAs.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">AWS</span
+              ><span class="service-tag">GCP</span
+              ><span class="service-tag">Docker</span
+              ><span class="service-tag">CI/CD</span>
+            </div>
+          </div>
+          <div
+            class="service-card reveal reveal-delay-2"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(249, 115, 22, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-orange">🔒</div>
+            <div class="service-title">Cybersecurity</div>
+            <div class="service-desc">
+              Comprehensive security audits, penetration testing, vulnerability
+              assessments, and proactive hardening to protect your digital
+              assets.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Pen Testing</span
+              ><span class="service-tag">VAPT</span
+              ><span class="service-tag">Compliance</span>
+            </div>
+          </div>
+          <div
+            class="service-card reveal reveal-delay-3"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(59, 130, 246, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-blue">🤖</div>
+            <div class="service-title">AI & Automation</div>
+            <div class="service-desc">
+              Integrate cutting-edge AI, LLMs, and workflow automation into your
+              products to boost efficiency and unlock intelligent features.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">LLM</span
+              ><span class="service-tag">OpenAI</span
+              ><span class="service-tag">Automation</span
+              ><span class="service-tag">ML</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DIGITAL MARKETING panel -->
+      <div class="svc-panel" id="svcPanelMkt">
+        <div
+          class="services-grid mkt-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr))"
+        >
+          <!-- 1 Creative Design -->
+          <div
+            class="service-card reveal reveal-delay-1"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(236, 72, 153, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-pink">🎨</div>
+            <div class="service-title">Creative, Design & Production</div>
+            <div class="service-desc">
+              Concept development, copywriting, corporate & promotional videos,
+              broadcast production (TV/Radio), print production, direct mail,
+              collateral materials design, sales support tools, sales promotion,
+              signage & point-of-purchase.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Concept Dev</span
+              ><span class="service-tag">Broadcast TV/Radio</span
+              ><span class="service-tag">Print</span
+              ><span class="service-tag">Signage</span>
+            </div>
+          </div>
+
+          <!-- 2 PR & Promotion -->
+          <div
+            class="service-card reveal reveal-delay-2"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(139, 92, 246, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-purple">📣</div>
+            <div class="service-title">Public Relations & Promotion</div>
+            <div class="service-desc">
+              Trade & consumer media relations, press kits, media training,
+              event planning & promotions, crisis management, strategic
+              partnering, media relations, viral marketing, social media /
+              social networking, satellite press tours.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">PR</span
+              ><span class="service-tag">Event Planning</span
+              ><span class="service-tag">Crisis Mgmt</span
+              ><span class="service-tag">Social Networking</span>
+            </div>
+          </div>
+
+          <!-- 3 Internet Marketing -->
+          <div
+            class="service-card reveal reveal-delay-3"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(249, 115, 22, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-orange">🌐</div>
+            <div class="service-title">Internet Marketing & Multimedia</div>
+            <div class="service-desc">
+              Website design & development, systems & hosting, content
+              management systems (CMS), strategic consulting, SEO / SEM
+              strategy, online advertising, RSS feeds, Google Analytics, mobile
+              marketing, e-commerce development & management.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Web Design</span
+              ><span class="service-tag">CMS</span
+              ><span class="service-tag">SEO/SEM</span
+              ><span class="service-tag">E-commerce</span>
+            </div>
+          </div>
+
+          <!-- 4 Media Planning -->
+          <div
+            class="service-card reveal reveal-delay-1"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(236, 72, 153, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-pink">📺</div>
+            <div class="service-title">Media Planning</div>
+            <div class="service-desc">
+              Radio, television & print media, outdoor / billboards, digital &
+              online advertising, interactive marketing — delivering your
+              message across every relevant channel to maximise reach and
+              frequency.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">TV & Radio</span
+              ><span class="service-tag">Outdoor</span
+              ><span class="service-tag">Digital</span
+              ><span class="service-tag">Interactive</span>
+            </div>
+          </div>
+
+          <!-- 5 Account Management -->
+          <div
+            class="service-card reveal reveal-delay-2"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(139, 92, 246, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-purple">📋</div>
+            <div class="service-title">Account Management</div>
+            <div class="service-desc">
+              Strategic planning, brand positioning, marketing plan development,
+              project management, and deep research — ensuring every campaign is
+              rooted in insight and aligned to your business goals.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Strategic Planning</span
+              ><span class="service-tag">Brand Positioning</span
+              ><span class="service-tag">Research</span>
+            </div>
+          </div>
+
+          <!-- 6 Print Production -->
+          <div
+            class="service-card reveal reveal-delay-3"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(249, 115, 22, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-orange">🖨️</div>
+            <div class="service-title">Print Production</div>
+            <div class="service-desc">
+              Brochures, leaflets, newspapers & magazine ads, publication
+              inserts, direct mail, annual reports — crafted with precision
+              print management and quality control at every stage.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Brochures</span
+              ><span class="service-tag">Newspaper Ads</span
+              ><span class="service-tag">Direct Mail</span
+              ><span class="service-tag">Annual Reports</span>
+            </div>
+          </div>
+
+          <!-- 7 Agenda -->
+          <div
+            class="service-card reveal reveal-delay-1"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(236, 72, 153, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-pink">📅</div>
+            <div class="service-title">Agenda</div>
+            <div class="service-desc">
+              Celebrity appearances, speakers & entertainment, event personnel
+              coordination, safe & secure sponsorships, public relations,
+              fundraising campaigns, presentation development, social media
+              campaigns, budget management.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Celebrity Mgmt</span
+              ><span class="service-tag">Sponsorships</span
+              ><span class="service-tag">Fundraising</span
+              ><span class="service-tag">Budget Mgmt</span>
+            </div>
+          </div>
+
+          <!-- 8 Event Planning -->
+          <div
+            class="service-card reveal reveal-delay-2"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(139, 92, 246, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-purple">🎪</div>
+            <div class="service-title">Event Planning</div>
+            <div class="service-desc">
+              Coordination, logistics & accommodation, procurement of
+              contractors, hospitality marketing services, conduct research,
+              themes & décor, transportation, invitations & management of
+              attendees, site supervision, event evaluation & surveys.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Logistics</span
+              ><span class="service-tag">Hospitality</span
+              ><span class="service-tag">Décor</span
+              ><span class="service-tag">Surveys</span>
+            </div>
+          </div>
+
+          <!-- 9 Relationship Marketing -->
+          <div
+            class="service-card reveal reveal-delay-3"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(249, 115, 22, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-orange">🤝</div>
+            <div class="service-title">Relationship Marketing</div>
+            <div class="service-desc">
+              User group & program development, community & subscriber building,
+              database marketing, partner programs, collaborative marketing,
+              trade marketing, direct mail, direct marketing, direct response
+              campaigns.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Database Mktg</span
+              ><span class="service-tag">Partner Programs</span
+              ><span class="service-tag">Direct Mail</span
+              ><span class="service-tag">Community</span>
+            </div>
+          </div>
+
+          <!-- 10 Resource Library -->
+          <div
+            class="service-card reveal reveal-delay-1"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(236, 72, 153, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-pink">📚</div>
+            <div class="service-title">Resource Library</div>
+            <div class="service-desc">
+              Needs assessment, photography, videography, audio production,
+              identity & collateral assets, YouTube channel clips, archiving
+              solutions, and comprehensive style guides to keep your brand
+              consistent.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Photography</span
+              ><span class="service-tag">Video</span
+              ><span class="service-tag">Style Guides</span
+              ><span class="service-tag">Archiving</span>
+            </div>
+          </div>
+
+          <!-- 11 Mobile Advertising Van -->
+          <div
+            class="service-card reveal reveal-delay-2"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(139, 92, 246, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-purple">🚐</div>
+            <div class="service-title">Mobile Advertising Van</div>
+            <div class="service-desc">
+              Thematic poster display, vehicle decoration with moving material,
+              GPS-enabled tracking for vehicles, live streaming of
+              advertisements, software-based online recording of the programme
+              for maximum street-level impact.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">OOH</span
+              ><span class="service-tag">GPS Tracking</span
+              ><span class="service-tag">Live Streaming</span
+              ><span class="service-tag">Mobile Ads</span>
+            </div>
+          </div>
+
+          <!-- 12 Identity & Research -->
+          <div
+            class="service-card reveal reveal-delay-3"
+            style="
+              --card-glow: linear-gradient(
+                135deg,
+                rgba(249, 115, 22, 0.1),
+                transparent
+              );
+            "
+          >
+            <div class="service-icon si-orange">🔬</div>
+            <div class="service-title">Identity & Research</div>
+            <div class="service-desc">
+              Logo design, creative gifts, signage, custom clothing &
+              illustrations. Research: customer tracking studies, attitude &
+              opinion tracking, growth opportunities, competitive analysis,
+              market analysis, and creative testing.
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Logo</span
+              ><span class="service-tag">Market Research</span
+              ><span class="service-tag">Tracking Studies</span
+              ><span class="service-tag">Creative Testing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="about-visual reveal">
+        <div class="about-img-wrap">
+          <!-- Animated tech illustration -->
+          <svg viewBox="0 0 600 450" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.5" />
+                <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.5" />
+              </linearGradient>
+              <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.5" />
+                <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.5" />
+              </linearGradient>
+              <radialGradient id="rg1" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.3" />
+                <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+              </radialGradient>
+              <filter id="blur"><feGaussianBlur stdDeviation="3" /></filter>
+            </defs>
+            <!-- Background grid -->
+            <rect width="600" height="450" fill="url(#rg1)" />
+            <g stroke="rgba(59,130,246,0.15)" stroke-width="1">
+              <line x1="0" y1="75" x2="600" y2="75" />
+              <line x1="0" y1="150" x2="600" y2="150" />
+              <line x1="0" y1="225" x2="600" y2="225" />
+              <line x1="0" y1="300" x2="600" y2="300" />
+              <line x1="0" y1="375" x2="600" y2="375" />
+              <line x1="100" y1="0" x2="100" y2="450" />
+              <line x1="200" y1="0" x2="200" y2="450" />
+              <line x1="300" y1="0" x2="300" y2="450" />
+              <line x1="400" y1="0" x2="400" y2="450" />
+              <line x1="500" y1="0" x2="500" y2="450" />
+            </g>
+            <!-- Central hub -->
+            <circle
+              cx="300"
+              cy="225"
+              r="70"
+              fill="none"
+              stroke="url(#g1)"
+              stroke-width="2"
+            >
+              <animateTransform
+                attributeName="transform"
+                type="rotate"
+                from="0 300 225"
+                to="360 300 225"
+                dur="20s"
+                repeatCount="indefinite"
+              />
+            </circle>
+            <circle
+              cx="300"
+              cy="225"
+              r="50"
+              fill="rgba(59,130,246,0.08)"
+              stroke="url(#g2)"
+              stroke-width="1.5"
+              stroke-dasharray="8 4"
+            >
+              <animateTransform
+                attributeName="transform"
+                type="rotate"
+                from="360 300 225"
+                to="0 300 225"
+                dur="12s"
+                repeatCount="indefinite"
+              />
+            </circle>
+            <!-- Logo grid in center -->
+            <g transform="translate(274, 199)">
+              <rect
+                x="0"
+                y="0"
+                width="22"
+                height="22"
+                rx="4"
+                fill="#f97316"
+                opacity="0.8"
+              >
+                <animate
+                  attributeName="opacity"
+                  values="0.8;0.4;0.8"
+                  dur="2s"
+                  repeatCount="indefinite"
+                />
+              </rect>
+              <rect
+                x="26"
+                y="0"
+                width="22"
+                height="22"
+                rx="4"
+                fill="#ec4899"
+                opacity="0.8"
+              >
+                <animate
+                  attributeName="opacity"
+                  values="0.8;0.4;0.8"
+                  dur="2s"
+                  begin="0.3s"
+                  repeatCount="indefinite"
+                />
+              </rect>
+              <rect
+                x="0"
+                y="26"
+                width="22"
+                height="22"
+                rx="4"
+                fill="#8b5cf6"
+                opacity="0.8"
+              >
+                <animate
+                  attributeName="opacity"
+                  values="0.8;0.4;0.8"
+                  dur="2s"
+                  begin="0.6s"
+                  repeatCount="indefinite"
+                />
+              </rect>
+              <rect
+                x="26"
+                y="26"
+                width="22"
+                height="22"
+                rx="4"
+                fill="#3b82f6"
+                opacity="0.8"
+              >
+                <animate
+                  attributeName="opacity"
+                  values="0.8;0.4;0.8"
+                  dur="2s"
+                  begin="0.9s"
+                  repeatCount="indefinite"
+                />
+              </rect>
+            </g>
+            <!-- Orbiting nodes -->
+            <g>
+              <circle
+                cx="300"
+                cy="135"
+                r="10"
+                fill="#3b82f6"
+                filter="url(#blur)"
+                opacity="0.8"
+              >
+                <animateMotion dur="8s" repeatCount="indefinite">
+                  <mpath href="#orbit1" />
+                </animateMotion>
+              </circle>
+            </g>
+            <path id="orbit1" d="M300,135 A90,90 0 1,1 299,135" fill="none" />
+            <!-- Connector lines -->
+            <line
+              x1="100"
+              y1="100"
+              x2="230"
+              y2="200"
+              stroke="rgba(59,130,246,0.25)"
+              stroke-width="1"
+              stroke-dasharray="4 4"
+            >
+              <animate
+                attributeName="stroke-opacity"
+                values="0.25;0.6;0.25"
+                dur="3s"
+                repeatCount="indefinite"
+              />
+            </line>
+            <line
+              x1="500"
+              y1="100"
+              x2="370"
+              y2="200"
+              stroke="rgba(139,92,246,0.25)"
+              stroke-width="1"
+              stroke-dasharray="4 4"
+            >
+              <animate
+                attributeName="stroke-opacity"
+                values="0.25;0.6;0.25"
+                dur="3s"
+                begin="1s"
+                repeatCount="indefinite"
+              />
+            </line>
+            <line
+              x1="100"
+              y1="350"
+              x2="230"
+              y2="250"
+              stroke="rgba(6,182,212,0.25)"
+              stroke-width="1"
+              stroke-dasharray="4 4"
+            >
+              <animate
+                attributeName="stroke-opacity"
+                values="0.25;0.6;0.25"
+                dur="3s"
+                begin="2s"
+                repeatCount="indefinite"
+              />
+            </line>
+            <line
+              x1="500"
+              y1="350"
+              x2="370"
+              y2="250"
+              stroke="rgba(249,115,22,0.25)"
+              stroke-width="1"
+              stroke-dasharray="4 4"
+            >
+              <animate
+                attributeName="stroke-opacity"
+                values="0.25;0.6;0.25"
+                dur="3s"
+                begin="0.5s"
+                repeatCount="indefinite"
+              />
+            </line>
+            <!-- Corner nodes -->
+            <circle
+              cx="100"
+              cy="100"
+              r="18"
+              fill="rgba(59,130,246,0.15)"
+              stroke="rgba(59,130,246,0.5)"
+              stroke-width="1.5"
+            />
+            <text
+              x="100"
+              y="105"
+              text-anchor="middle"
+              fill="#3b82f6"
+              font-size="14"
+            >
+              🎨
+            </text>
+            <circle
+              cx="500"
+              cy="100"
+              r="18"
+              fill="rgba(139,92,246,0.15)"
+              stroke="rgba(139,92,246,0.5)"
+              stroke-width="1.5"
+            />
+            <text
+              x="500"
+              y="105"
+              text-anchor="middle"
+              fill="#8b5cf6"
+              font-size="14"
+            >
+              💻
+            </text>
+            <circle
+              cx="100"
+              cy="350"
+              r="18"
+              fill="rgba(6,182,212,0.15)"
+              stroke="rgba(6,182,212,0.5)"
+              stroke-width="1.5"
+            />
+            <text
+              x="100"
+              y="355"
+              text-anchor="middle"
+              fill="#06b6d4"
+              font-size="14"
+            >
+              📱
+            </text>
+            <circle
+              cx="500"
+              cy="350"
+              r="18"
+              fill="rgba(249,115,22,0.15)"
+              stroke="rgba(249,115,22,0.5)"
+              stroke-width="1.5"
+            />
+            <text
+              x="500"
+              y="355"
+              text-anchor="middle"
+              fill="#f97316"
+              font-size="14"
+            >
+              🚀
+            </text>
+            <!-- Data packets -->
+            <circle r="4" fill="#3b82f6">
+              <animateMotion dur="2.5s" repeatCount="indefinite">
+                <mpath href="#path1" />
+              </animateMotion>
+            </circle>
+            <path id="path1" d="M100,100 L230,200" fill="none" />
+            <circle r="4" fill="#8b5cf6">
+              <animateMotion dur="2.8s" repeatCount="indefinite" begin="1s">
+                <mpath href="#path2" />
+              </animateMotion>
+            </circle>
+            <path id="path2" d="M500,100 L370,200" fill="none" />
+          </svg>
+        </div>
+        <div class="about-badge">
+          <div class="about-badge-num">2025</div>
+          <div class="about-badge-text">Year Registered</div>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <div class="section-tag reveal">Our Story</div>
+        <h2 class="section-h2 reveal reveal-delay-1">
+          Building Digital <em>Futures</em> Together
+        </h2>
+        <p class="section-sub reveal reveal-delay-2">
+          Founded in 2025, Innovibe Pixels LLP was born from a shared passion
+          for technology and creativity. We're a team of designers, developers,
+          and marketers on a mission to help businesses thrive in the digital
+          age.
+        </p>
+        <div class="about-features">
+          <div class="about-feat reveal reveal-delay-1">
+            <div class="feat-icon si-blue">🎯</div>
+            <div>
+              <div class="feat-title">Results-Driven Approach</div>
+              <div class="feat-text">
+                Every project is laser-focused on measurable outcomes — traffic,
+                leads, conversions, and growth.
+              </div>
+            </div>
+          </div>
+          <div class="about-feat reveal reveal-delay-2">
+            <div class="feat-icon si-purple">🤝</div>
+            <div>
+              <div class="feat-title">Client Partnership</div>
+              <div class="feat-text">
+                We treat every client as a long-term partner, not just a
+                project. Your success is our success.
+              </div>
+            </div>
+          </div>
+          <div class="about-feat reveal reveal-delay-3">
+            <div class="feat-icon si-cyan">⚡</div>
+            <div>
+              <div class="feat-title">Cutting-Edge Technology</div>
+              <div class="feat-text">
+                We stay ahead of the curve — using the latest tools, frameworks,
+                and strategies to future-proof your digital presence.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- CLIENTS -->
+    <section id="clients">
+      <div class="clients-header reveal">
+        <div class="section-tag">Trusted By</div>
+        <h2 class="section-h2">Our <em>Partners</em> & Clients</h2>
+        <p class="section-sub" style="margin: 0 auto">
+          Proud to collaborate with innovative brands across technology,
+          marketing, and beyond — building lasting digital success together.
+        </p>
+      </div>
+
+      <div class="clients-tabs reveal reveal-delay-1">
+        <button class="client-tab active" onclick="switchTab(this, 'tech')">
+          🛠 Tech Clients
+        </button>
+        <button class="client-tab" onclick="switchTab(this, 'marketing')">
+          📣 Marketing Clients
+        </button>
+      </div>
+
+      <!-- TECH clients (IT SOLUTIONS) -->
+      <div id="tab-tech" class="reveal reveal-delay-2">
+        <div class="clients-track-wrap">
+          <div class="clients-track">
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/matrix.png"
+                alt="Matrix"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Matrix</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/rural development gc.png"
+                alt="Rural Development"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Rural Dev</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/up  govt logo gc.png"
+                alt="UP Government"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">UP Govt</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/urban development gc.jpg"
+                alt="Urban Development"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Urban Dev</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/water irrigation.jpg"
+                alt="Water Irrigation"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Water Irrig</span>
+            </div>
+            <!-- Duplicate for infinite loop -->
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/matrix.png"
+                alt="Matrix"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Matrix</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/rural development gc.png"
+                alt="Rural Development"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Rural Dev</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/up  govt logo gc.png"
+                alt="UP Government"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">UP Govt</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/urban development gc.jpg"
+                alt="Urban Development"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Urban Dev</span>
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="IT SOLUTIONS/water irrigation.jpg"
+                alt="Water Irrigation"
+                style="
+                  max-width: 80%;
+                  max-height: 80px;
+                  object-fit: contain;
+                  margin-bottom: 8px;
+                "
+              />
+              <span style="font-size: 0.85rem">Water Irrig</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MARKETING clients (hidden by default) -->
+      <div
+        id="tab-marketing"
+        style="display: none"
+        class="reveal reveal-delay-2"
+      >
+        <div class="clients-track-wrap">
+          <div class="clients-track">
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165214.png"
+                alt="Client 1"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165233.png"
+                alt="Client 2"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165253.png"
+                alt="Client 3"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165306.png"
+                alt="Client 4"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165324.png"
+                alt="Client 5"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165415.png"
+                alt="Client 6"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165436.png"
+                alt="Client 7"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165451.png"
+                alt="Client 8"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165534.png"
+                alt="Client 9"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <!-- Duplicate for infinite loop -->
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165214.png"
+                alt="Client 1"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165233.png"
+                alt="Client 2"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165253.png"
+                alt="Client 3"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165306.png"
+                alt="Client 4"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165324.png"
+                alt="Client 5"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165415.png"
+                alt="Client 6"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165436.png"
+                alt="Client 7"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165451.png"
+                alt="Client 8"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+            <div
+              class="client-logo"
+              style="
+                flex-shrink: 0;
+                width: 160px;
+                height: 140px;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <img
+                src="marketing clients/Screenshot 2026-04-14 165534.png"
+                alt="Client 9"
+                style="max-width: 90%; max-height: 85px; object-fit: contain"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- PROCESS -->
+    <section id="process">
+      <div class="process-header reveal">
+        <div class="section-tag">How We Work</div>
+        <h2 class="section-h2">Our <em>Process</em></h2>
+        <p class="section-sub" style="margin: 0 auto">
+          A proven workflow that takes your project from concept to launch — on
+          time, on brand, and beyond expectations.
+        </p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step reveal reveal-delay-1">
+          <div class="step-num">01</div>
+          <div class="step-title">Discover</div>
+          <div class="step-desc">
+            Deep-dive into your goals, audience, and market to build a strategic
+            foundation.
+          </div>
+        </div>
+        <div class="process-step reveal reveal-delay-2">
+          <div class="step-num">02</div>
+          <div class="step-title">Strategize</div>
+          <div class="step-desc">
+            Craft a tailored roadmap combining design, tech, and marketing for
+            maximum impact.
+          </div>
+        </div>
+        <div class="process-step reveal reveal-delay-3">
+          <div class="step-num">03</div>
+          <div class="step-title">Create</div>
+          <div class="step-desc">
+            Build pixel-perfect designs and robust solutions with agile
+            execution and transparency.
+          </div>
+        </div>
+        <div class="process-step reveal reveal-delay-4">
+          <div class="step-num">04</div>
+          <div class="step-title">Launch</div>
+          <div class="step-desc">
+            Deploy, test, and go live — then continuously optimize for sustained
+            growth and performance.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="section-tag reveal">Contact Us</div>
+          <h2 class="section-h2 reveal reveal-delay-1">
+            Let's Build Something <em>Great</em>
+          </h2>
+          <p class="section-sub reveal reveal-delay-2">
+            Have a project in mind? Let's talk. We're always excited to
+            collaborate with ambitious brands and bold ideas.
+          </p>
+          <div class="contact-items">
+            <div class="contact-item reveal reveal-delay-1">
+              <div class="ci-icon">📧</div>
+              <div>
+                <div class="ci-label">Email Us</div>
+                <div class="ci-value">innovibepixels@gmail.com</div>
+              </div>
+            </div>
+            <div class="contact-item reveal reveal-delay-2">
+              <div class="ci-icon">📞</div>
+              <div>
+                <div class="ci-label">Call Us</div>
+                <div class="ci-value">+91 8318505626</div>
+              </div>
+            </div>
+            <div class="contact-item reveal reveal-delay-3">
+              <div class="ci-icon">📍</div>
+              <div>
+                <div class="ci-label">Office Address</div>
+                <div class="ci-value">
+                  2nd Floor, 204, Akriti Tower,<br />
+                  V.S. Marg, Lucknow – 226001,<br />
+                  Uttar Pradesh, India
+                </div>
+                <div
+                  style="
+                    width: 200px;
+                    height: 200px;
+                    margin-top: 12px;
+                    margin-left: auto;
+                    margin-right: auto;
+                  "
+                >
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3560.7291755397916!2d80.84459!3d26.84639!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bff95c9999999%3A0x1234567890!2sAkriti%20Tower%2C%20Lucknow!5e0!3m2!1sen!2sin!4v1234567890123"
+                    width="100%"
+                    height="100%"
+                    style="
+                      border: 0;
+                      border-radius: 50%;
+                      box-shadow: 0 8px 32px rgba(59, 130, 246, 0.3);
+                    "
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                  ></iframe>
+                </div>
+              </div>
+            </div>
+            <div class="contact-item reveal reveal-delay-4">
+              <div class="ci-icon">🕐</div>
+              <div>
+                <div class="ci-label">Response Time</div>
+                <div class="ci-value">Within 24 hours</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form reveal reveal-delay-2" id="contactForm">
+          <div class="form-inner" id="formInner">
+            <div class="form-title">Get in Touch 👋</div>
+            <div class="form-sub">
+              Fill out the form and we'll get back to you shortly.
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name</label>
+                <input type="text" placeholder="John" />
+              </div>
+              <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" placeholder="Doe" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="john@company.com" />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+91 00000 00000" />
+            </div>
+            <div class="form-group">
+              <label>Service Interested In</label>
+              <select>
+                <option value="" disabled selected>Select a service...</option>
+                <option>UI/UX Design</option>
+                <option>Web Development</option>
+                <option>Mobile App Development</option>
+                <option>Digital Marketing</option>
+                <option>Brand Identity</option>
+                <option>Growth Strategy</option>
+                <option>Full Package</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Your Message</label>
+              <textarea
+                placeholder="Tell us about your project, goals, and timeline..."
+              ></textarea>
+            </div>
+            <button class="submit-btn" onclick="handleSubmit()">
+              Send Message →
+            </button>
+          </div>
+          <div class="form-success" id="formSuccess">
+            <div class="check">✓</div>
+            <h3>Message Sent!</h3>
+            <p>
+              Thanks for reaching out. We'll get back to you within 24 hours.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">
+            <div class="logo-icon" style="width: 32px; height: 32px">
+              <div
+                class="logo-grid"
+                style="width: 22px; height: 22px; top: 5px; left: 1px"
+              >
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div
+                class="logo-swoosh"
+                style="width: 22px; height: 32px; top: 0; left: 8px"
+              ></div>
+            </div>
+            <span class="footer-logo-txt"
+              ><span>I</span>nnovibe Pixels LLP</span
+            >
+          </a>
+          <p class="footer-tagline">
+            Where pixels meet innovation. A full-service creative tech &
+            marketing studio registered in 2025.
+          </p>
+          <div class="footer-social">
+            <a class="social-btn" href="#" title="Twitter">𝕏</a>
+            <a class="social-btn" href="#" title="LinkedIn">in</a>
+            <a class="social-btn" href="#" title="Instagram">◉</a>
+            <a class="social-btn" href="#" title="Dribbble">◎</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">UI/UX Design</a></li>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Mobile Apps</a></li>
+            <li><a href="#services">Digital Marketing</a></li>
+            <li><a href="#services">Brand Identity</a></li>
+            <li><a href="#services">Growth Strategy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#clients">Our Clients</a></li>
+            <li><a href="#process">Our Process</a></li>
+            <li><a href="#contact">Careers</a></li>
+            <li><a href="#contact">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>
+              <a href="mailto:innovibepixels@gmail.com"
+                >innovibepixels@gmail.com</a
+              >
+            </li>
+            <li><a href="tel:+918318505626">+91 8318505626</a></li>
+            <li><a href="#contact">Get a Quote</a></li>
+            <li><a href="#contact">Support</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          © 2025–2026 <span>Innovibe Pixels LLP</span>. All rights reserved.
+          Registered in India 2025.
+        </div>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // === HERO TOGGLE ===
+      function switchHeroPanel(tab, btn) {
+        // pills
+        document
+          .querySelectorAll(".toggle-pill")
+          .forEach((p) => p.classList.remove("active"));
+        btn.classList.add("active");
+        // panels — animate out current
+        const panels = document.querySelectorAll(".hero-panel");
+        panels.forEach((p) => {
+          if (p.classList.contains("active")) {
+            p.style.opacity = "0";
+            p.style.transform = "translateY(-10px)";
+            setTimeout(() => {
+              p.classList.remove("active");
+              p.style.opacity = "";
+              p.style.transform = "";
+            }, 300);
+          }
+        });
+        setTimeout(() => {
+          const target = document.getElementById("panel-" + tab);
+          target.classList.add("active");
+          target.style.opacity = "0";
+          target.style.transform = "translateY(16px)";
+          requestAnimationFrame(() => {
+            target.style.opacity = "1";
+            target.style.transform = "translateY(0)";
+          });
+        }, 200);
+        // also sync the services section tab
+        switchSvcTabBtn(tab);
+      }
+
+      // === SERVICES TAB ===
+      function switchSvcTabBtn(tab) {
+        ["it", "mkt"].forEach((t) => {
+          document
+            .getElementById("svcTab" + (t === "it" ? "It" : "Mkt"))
+            .classList.toggle("active", t === tab);
+          document
+            .getElementById("svcPanel" + (t === "it" ? "It" : "Mkt"))
+            .classList.toggle("active", t === tab);
+        });
+      }
+      function switchSvcTab(e, tab) {
+        if (e && e.preventDefault) e.preventDefault();
+        switchSvcTabBtn(tab);
+        setTimeout(() => {
+          document
+            .getElementById("services")
+            .scrollIntoView({ behavior: "smooth" });
+        }, 50);
+      }
+
+      // === THEME TOGGLE ===
+      function toggleTheme() {
+        const body = document.body;
+        const isDarkMode = body.classList.contains("day-mode");
+        const themeIcon = document.getElementById("themeIcon");
+
+        if (isDarkMode) {
+          body.classList.remove("day-mode");
+          themeIcon.textContent = "🌙";
+          localStorage.setItem("theme", "dark");
+        } else {
+          body.classList.add("day-mode");
+          themeIcon.textContent = "☀️";
+          localStorage.setItem("theme", "light");
+        }
+      }
+
+      // Initialize theme from localStorage
+      window.addEventListener("DOMContentLoaded", () => {
+        const savedTheme = localStorage.getItem("theme") || "dark";
+        const body = document.body;
+        const themeIcon = document.getElementById("themeIcon");
+
+        if (savedTheme === "light") {
+          body.classList.add("day-mode");
+          themeIcon.textContent = "☀️";
+        } else {
+          body.classList.remove("day-mode");
+          themeIcon.textContent = "🌙";
+        }
+      });
+
+      // === CURSOR ===
+      const cursor = document.getElementById("cursor");
+      const ring = document.getElementById("cursorRing");
+      let mx = 0,
+        my = 0,
+        rx = 0,
+        ry = 0;
+      document.addEventListener("mousemove", (e) => {
+        mx = e.clientX;
+        my = e.clientY;
+      });
+      function animCursor() {
+        cursor.style.left = mx + "px";
+        cursor.style.top = my + "px";
+        rx += (mx - rx) * 0.15;
+        ry += (my - ry) * 0.15;
+        ring.style.left = rx + "px";
+        ring.style.top = ry + "px";
+        requestAnimationFrame(animCursor);
+      }
+      animCursor();
+
+      // === STARS ===
+      const starsEl = document.getElementById("stars");
+      for (let i = 0; i < 120; i++) {
+        const s = document.createElement("div");
+        s.className = "star";
+        const size = Math.random() * 2.5 + 0.5;
+        s.style.cssText = `width:${size}px;height:${size}px;top:${Math.random() * 100}%;left:${Math.random() * 100}%;--dur:${2 + Math.random() * 4}s;--del:${Math.random() * 5}s;`;
+        starsEl.appendChild(s);
+      }
+
+      // === NAVBAR SCROLL ===
+      const navbar = document.getElementById("navbar");
+      window.addEventListener("scroll", () => {
+        navbar.classList.toggle("scrolled", window.scrollY > 50);
+      });
+
+      // === REVEAL ON SCROLL ===
+      const revEls = document.querySelectorAll(".reveal");
+      const obs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("visible");
+            }
+          });
+        },
+        { threshold: 0.12 },
+      );
+      revEls.forEach((el) => obs.observe(el));
+
+      // === COUNTER ===
+      const counters = document.querySelectorAll(".count-num");
+      const cObs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              const target = +e.target.dataset.target;
+              let cur = 0;
+              const step = target / 60;
+              const t = setInterval(() => {
+                cur = Math.min(cur + step, target);
+                e.target.textContent = Math.floor(cur);
+                if (cur >= target) clearInterval(t);
+              }, 20);
+              cObs.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.5 },
+      );
+      counters.forEach((c) => cObs.observe(c));
+
+      // === CLIENT TABS ===
+      function switchTab(btn, tab) {
+        document
+          .querySelectorAll(".client-tab")
+          .forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("tab-tech").style.display =
+          tab === "tech" ? "block" : "none";
+        document.getElementById("tab-marketing").style.display =
+          tab === "marketing" ? "block" : "none";
+      }
+
+      // === FORM SUBMIT ===
+      function handleSubmit() {
+        document.getElementById("formInner").style.display = "none";
+        document.getElementById("formSuccess").style.display = "block";
+      }
+
+      // === MOBILE NAV ===
+      function closeMobileNav() {
+        document.getElementById("mobileNav").classList.remove("open");
+      }
+
+      // Close mobile nav on escape
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeMobileNav();
+      });
+    </script>
+  </body>
+</html>
